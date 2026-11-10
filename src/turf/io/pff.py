@@ -16,7 +16,7 @@ from __future__ import annotations
 
 import bz2
 import json
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -30,28 +30,47 @@ class AttackingDirections:
     +1  → team attacks toward positive x in that period
     -1  → team attacks toward negative x in that period
 
-    Source: metadata homeTeamStartLeft (ground truth from PFF).
-    Teams swap sides in period 2.
+    Source: metadata homeTeamStartLeft (regulation) and
+    homeTeamStartLeftExtraTime (extra time). Teams swap sides each half.
+    Extra time fields are None for matches that did not go to extra time.
     """
 
     home_p1: int
     away_p1: int
     home_p2: int
     away_p2: int
+    home_p3: int | None = field(default=None)
+    away_p3: int | None = field(default=None)
+    home_p4: int | None = field(default=None)
+    away_p4: int | None = field(default=None)
 
     def for_team(self, team: str, period: int) -> int:
-        """Return attacking direction for team ('home'|'away') and period (1|2).
+        """Return attacking direction for team ('home'|'away') and period (1–4).
 
-        Raises ValueError for periods other than 1 or 2 (extra time not yet
-        supported — homeTeamStartLeftExtraTime is in metadata but ignored here).
+        Raises ValueError if the period is out of range, the team is unknown,
+        or extra time direction is not available (match did not go to ET).
         """
-        if period not in (1, 2):
-            raise ValueError(f"Period {period} not supported (only 1 or 2)")
-        if team == "home":
-            return self.home_p1 if period == 1 else self.home_p2
-        if team == "away":
-            return self.away_p1 if period == 1 else self.away_p2
-        raise ValueError(f"Unknown team '{team}' — expected 'home' or 'away'")
+        if team not in ("home", "away"):
+            raise ValueError(f"Unknown team '{team}' — expected 'home' or 'away'")
+        if period == 1:
+            return self.home_p1 if team == "home" else self.away_p1
+        if period == 2:
+            return self.home_p2 if team == "home" else self.away_p2
+        if period == 3:
+            val = self.home_p3 if team == "home" else self.away_p3
+            if val is None:
+                raise ValueError(
+                    "Period 3 direction not available — match did not go to extra time"
+                )
+            return val
+        if period == 4:
+            val = self.home_p4 if team == "home" else self.away_p4
+            if val is None:
+                raise ValueError(
+                    "Period 4 direction not available — match did not go to extra time"
+                )
+            return val
+        raise ValueError(f"Period {period} not supported (only 1–4)")
 
 
 @dataclass
@@ -82,18 +101,31 @@ def _parse_meta(meta_path: Path) -> dict[str, Any]:
 
 
 def _attacking_directions(meta: dict[str, Any]) -> AttackingDirections:
-    """Derive attacking directions from homeTeamStartLeft.
+    """Derive attacking directions from PFF metadata.
 
-    homeTeamStartLeft=True  → home attacks right (+1) in period 1.
-    Teams swap in period 2.
+    homeTeamStartLeft=True       → home attacks right (+1) in period 1.
+    homeTeamStartLeftExtraTime=True → home attacks right (+1) in period 3.
+    Teams swap sides each half. ET fields are None when the match did not
+    go to extra time (homeTeamStartLeftExtraTime is absent or None).
     """
     home_starts_left: bool = bool(meta["homeTeamStartLeft"])
     home_p1 = 1 if home_starts_left else -1
+
+    et_raw = meta.get("homeTeamStartLeftExtraTime")
+    if et_raw is not None:
+        home_p3: int | None = 1 if bool(et_raw) else -1
+    else:
+        home_p3 = None
+
     return AttackingDirections(
         home_p1=home_p1,
         away_p1=-home_p1,
         home_p2=-home_p1,
         away_p2=home_p1,
+        home_p3=home_p3,
+        away_p3=-home_p3 if home_p3 is not None else None,
+        home_p4=-home_p3 if home_p3 is not None else None,
+        away_p4=home_p3,
     )
 
 
