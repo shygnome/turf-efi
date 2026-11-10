@@ -158,25 +158,21 @@ def plot_frame(
     for team, alpha in [(home_team, 1.0), (away_team, 0.55)]:
         color = _TEAM_COLORS.get(team, "#aaaaaa")
         gk_id = _find_gk_id(frame, team)
-        n = 1
-        while True:
-            xc, yc = f"{team}_{n}_x", f"{team}_{n}_y"
-            if xc not in frame.index:
-                break
+        for pid in _player_ids(frame, team):
             try:
-                xf, yf = float(frame[xc]), float(frame[yc])
+                xf = float(frame[f"{team}_{pid}_x"])
+                yf = float(frame[f"{team}_{pid}_y"])
                 if not (math.isnan(xf) or math.isnan(yf)):
                     _draw_player(
                         ax, xf, yf, color,
-                        is_gk=(str(n) == gk_id),
-                        label=str(n),
+                        is_gk=(pid == gk_id),
+                        label=pid,
                         alpha=alpha,
                         edge_color=theme["edge_color"],
                         num_color=theme["num_color"],
                     )
             except (TypeError, ValueError):
                 pass
-            n += 1
 
     # Ball
     try:
@@ -227,25 +223,18 @@ def plot_lines_frame(
 
     gk_x = _gk_x(frame, defending_team)
     lines_players: dict[int, list[tuple[float, float]]] = {}
-    n = 1
-    while True:
-        xc = f"{defending_team}_{n}_x"
-        if xc not in frame.index:
-            break
-        yc       = f"{defending_team}_{n}_y"
-        line_col = f"{defending_team}_{n}_line"
+    for pid in _player_ids(frame, defending_team):
+        xc = f"{defending_team}_{pid}_x"
+        yc = f"{defending_team}_{pid}_y"
+        line_col = f"{defending_team}_{pid}_line"
         try:
-            xf     = float(frame[xc])
-            yf     = float(frame[yc])
-            ln_raw = (
-                float(frame[line_col])
-                if line_col in frame.index else float("nan")
-            )
+            xf = float(frame[xc])
+            yf = float(frame[yc])
+            ln_raw = float(frame[line_col]) if line_col in frame.index else float("nan")
             if not (math.isnan(xf) or math.isnan(yf) or math.isnan(ln_raw)):
                 lines_players.setdefault(int(ln_raw), []).append((xf, yf))
         except (TypeError, ValueError):
             pass
-        n += 1
 
     active = {
         ln: pts
@@ -536,25 +525,21 @@ def _draw_team(
     color = _TEAM_COLORS.get(team, "#aaaaaa")
     if gk_id is None:
         gk_id = _find_gk_id(row, team)
-    n = 1
-    while True:
-        xc, yc = f"{team}_{n}_x", f"{team}_{n}_y"
-        if xc not in row.index:
-            break
+    for pid in _player_ids(row, team):
+        xc, yc = f"{team}_{pid}_x", f"{team}_{pid}_y"
         try:
             xf, yf = float(row[xc]), float(row[yc])
             if not (math.isnan(xf) or math.isnan(yf)):
                 _draw_player(
                     ax, xf, yf, color,
-                    is_gk=(str(n) == gk_id),
-                    label=str(n),
+                    is_gk=(pid == gk_id),
+                    label=pid,
                     alpha=alpha,
                     edge_color=theme["edge_color"],
                     num_color=theme["num_color"],
                 )
         except (TypeError, ValueError):
             pass
-        n += 1
 
 
 def _draw_depth_panel(
@@ -628,6 +613,16 @@ def _draw_depth_panel(
 # ── private data helpers ───────────────────────────────────────────────────────
 
 
+def _player_ids(row: pd.Series, team: str) -> list[str]:
+    """Jersey IDs present in row for team, sorted numerically."""
+    prefix = f"{team}_"
+    ids = {
+        c[len(prefix):-2] for c in row.index
+        if c.startswith(prefix) and c.endswith("_x")
+    }
+    return sorted(ids, key=lambda v: int(v) if v.isdigit() else 0)
+
+
 def _find_gk_id(row: pd.Series, team: str) -> str | None:
     """Fallback GK detection used when _line columns are absent.
 
@@ -636,18 +631,13 @@ def _find_gk_id(row: pd.Series, team: str) -> str | None:
     This avoids misidentifying an outfielder who pushed into the opponent's half.
     """
     x_vals: dict[str, float] = {}
-    n = 1
-    while True:
-        xc = f"{team}_{n}_x"
-        if xc not in row.index:
-            break
+    for pid in _player_ids(row, team):
         try:
-            xf = float(row[xc])
+            xf = float(row[f"{team}_{pid}_x"])
             if not math.isnan(xf):
-                x_vals[str(n)] = xf
+                x_vals[pid] = xf
         except (TypeError, ValueError):
             pass
-        n += 1
     if not x_vals:
         return None
     xs = list(x_vals.values())
@@ -660,22 +650,16 @@ def _find_gk_id(row: pd.Series, team: str) -> str | None:
 def _find_gk_id_from_lines(row: pd.Series, team: str) -> str | None:
     """GK detection from analyze_lines output: player where _line == 0.
     Falls back to position-based _find_gk_id if no _line columns found."""
-    n = 1
     found_any_line_col = False
-    while True:
-        xc = f"{team}_{n}_x"
-        if xc not in row.index:
-            break
-        lc = f"{team}_{n}_line"
+    for pid in _player_ids(row, team):
+        lc = f"{team}_{pid}_line"
         if lc in row.index:
             found_any_line_col = True
             try:
                 if int(float(row[lc])) == 0:
-                    return str(n)
+                    return pid
             except (TypeError, ValueError):
                 pass
-        n += 1
-    # No _line column found — fall back to position heuristic
     if not found_any_line_col:
         return _find_gk_id(row, team)
     return None
@@ -699,13 +683,8 @@ def _players_by_line(
     row: pd.Series, team: str
 ) -> dict[int, list[tuple[float, float]]]:
     result: dict[int, list[tuple[float, float]]] = {}
-    n = 1
-    while True:
-        xc = f"{team}_{n}_x"
-        if xc not in row.index:
-            break
-        yc = f"{team}_{n}_y"
-        lc = f"{team}_{n}_line"
+    for pid in _player_ids(row, team):
+        xc, yc, lc = f"{team}_{pid}_x", f"{team}_{pid}_y", f"{team}_{pid}_line"
         try:
             xf, yf = float(row[xc]), float(row[yc])
             ln = float(row[lc]) if lc in row.index else float("nan")
@@ -713,7 +692,6 @@ def _players_by_line(
                 result.setdefault(int(ln), []).append((xf, yf))
         except (TypeError, ValueError):
             pass
-        n += 1
     return result
 
 
@@ -721,18 +699,13 @@ def _player_xy_with_ids(
     row: pd.Series, team: str
 ) -> list[tuple[str, float, float]]:
     out: list[tuple[str, float, float]] = []
-    n = 1
-    while True:
-        xc, yc = f"{team}_{n}_x", f"{team}_{n}_y"
-        if xc not in row.index:
-            break
+    for pid in _player_ids(row, team):
         try:
-            xf, yf = float(row[xc]), float(row[yc])
+            xf, yf = float(row[f"{team}_{pid}_x"]), float(row[f"{team}_{pid}_y"])
             if not (math.isnan(xf) or math.isnan(yf)):
-                out.append((str(n), xf, yf))
+                out.append((pid, xf, yf))
         except (TypeError, ValueError):
             pass
-        n += 1
     return out
 
 
@@ -749,20 +722,15 @@ def _closest_player(
 ) -> tuple[float, float] | None:
     best: tuple[float, float] | None = None
     best_d = float("inf")
-    n = 1
-    while True:
-        xc, yc = f"{team}_{n}_x", f"{team}_{n}_y"
-        if xc not in row.index:
-            break
+    for pid in _player_ids(row, team):
         try:
-            xf, yf = float(row[xc]), float(row[yc])
+            xf, yf = float(row[f"{team}_{pid}_x"]), float(row[f"{team}_{pid}_y"])
             if not (math.isnan(xf) or math.isnan(yf)):
                 d = (xf - ref_x) ** 2 + (yf - ref_y) ** 2
                 if d < best_d:
                     best_d, best = d, (xf, yf)
         except (TypeError, ValueError):
             pass
-        n += 1
     return best
 
 
