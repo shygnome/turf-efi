@@ -73,6 +73,8 @@ _DARK_THEME: dict[str, str] = {
 # ── marker / color constants ───────────────────────────────────────────────────
 
 _TEAM_COLORS: dict[str, str] = {
+    "home": "#4e79a7",
+    "away": "#e15759",
     "Home": "#4e79a7",
     "Away": "#e15759",
 }
