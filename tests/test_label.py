@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from pathlib import Path
-
 import pandas as pd
 import pytest
 
@@ -267,28 +265,24 @@ class TestDetectLineBreak:
 
 
 # ---------------------------------------------------------------------------
-# label_event (integration — uses a real directory structure)
+# label_event (integration — in-memory lines DataFrame)
 # ---------------------------------------------------------------------------
 
 
 class TestLabelEvent:
-    def _build_event_dir(
-        self, tmp_path: Path, gk_x: float, line_xs: dict[int, list[float]]
-    ) -> tuple[Path, str]:
-        """Write a minimal lines.csv and return (event_dir, defending_team)."""
-        team = "Away"
+    def _build_lines_df(
+        self, gk_x: float, line_xs: dict[int, list[float]]
+    ) -> tuple[pd.DataFrame, str]:
+        """Build an analyze_lines-shaped DataFrame; return (lines_df, team)."""
+        team = "away"
         n_frames = 5
         rows = []
         for f in range(n_frames):
-            row: dict[str, object] = {
-                "frame": float(f),
-                "Period": 1.0,
-                "Time [s]": float(f) * 0.04,
-            }
-            row[f"{team}_0_x"] = gk_x
-            row[f"{team}_0_y"] = 0.0
-            row[f"{team}_0_line"] = 0.0
-            player_num = 1
+            row: dict[str, object] = {"period": 1, "time_s": float(f) * 0.04}
+            row[f"{team}_1_x"] = gk_x
+            row[f"{team}_1_y"] = 0.0
+            row[f"{team}_1_line"] = 0.0
+            player_num = 2
             for leak_line, xs in line_xs.items():
                 for x in xs:
                     row[f"{team}_{player_num}_x"] = x
@@ -297,36 +291,46 @@ class TestLabelEvent:
                     player_num += 1
             row["ball_x"] = float(f)  # ball moves +x each frame
             row["ball_y"] = 0.0
-            row["line_count"] = float(len(line_xs))
+            row["line_count"] = len(line_xs)
             rows.append(row)
+        return pd.DataFrame(rows), team
 
-        df = pd.DataFrame(rows)
-        event_dir = tmp_path / "0"
-        event_dir.mkdir()
-        df.to_csv(event_dir / "lines.csv", index=False)
-        return event_dir, team
-
-    def test_label_event_line_breaking(self, tmp_path: Path) -> None:
+    def test_label_event_line_breaking(self) -> None:
         # GK at +40: attack_dir=+1
         # Conceptual L1=10 (line 1 players at x=10), L2=20
         # Ball moves from x=0 (frame 0) to x=4 (frame 4)
         # Start zone: x=0 < 10 → L1-zone; End zone: x=4 < 10 → L1-zone → NO break
-        event_dir, team = self._build_event_dir(
-            tmp_path, gk_x=40.0, line_xs={1: [10.0, 10.0], 2: [20.0, 20.0]}
+        lines_df, team = self._build_lines_df(
+            gk_x=40.0, line_xs={1: [10.0, 10.0], 2: [20.0, 20.0]}
         )
-        result = label_event(event_dir, team)
+        result = label_event(lines_df, team)
         assert result["is_line_breaking"] is False
 
-    def test_label_event_break_detected(self, tmp_path: Path) -> None:
+    def test_label_event_break_detected(self) -> None:
         # Ball moves from x=0 (frame 0) to x=4 (frame 4)
         # Lines: L1 at x=3, L2 at x=15
         # Start: x=0 < 3 → L1-zone; End: x=4 between 3 and 15 → L2-zone → break
-        event_dir, team = self._build_event_dir(
-            tmp_path, gk_x=40.0, line_xs={1: [3.0, 3.0], 2: [15.0, 15.0]}
+        lines_df, team = self._build_lines_df(
+            gk_x=40.0, line_xs={1: [3.0, 3.0], 2: [15.0, 15.0]}
         )
-        result = label_event(event_dir, team)
+        result = label_event(lines_df, team)
         assert result["is_line_breaking"] is True
         assert result["lines_broken"] == [1]
+
+    def test_label_event_does_not_mutate_input(self) -> None:
+        lines_df, team = self._build_lines_df(
+            gk_x=40.0, line_xs={1: [3.0, 3.0], 2: [15.0, 15.0]}
+        )
+        before = lines_df.copy()
+        label_event(lines_df, team)
+        pd.testing.assert_frame_equal(lines_df, before)
+
+    def test_label_event_empty_df_raises(self) -> None:
+        lines_df, team = self._build_lines_df(
+            gk_x=40.0, line_xs={1: [3.0, 3.0], 2: [15.0, 15.0]}
+        )
+        with pytest.raises(ValueError, match="empty"):
+            label_event(lines_df.iloc[0:0], team)
 
 
 # ---------------------------------------------------------------------------
@@ -813,25 +817,20 @@ class TestComputeLocationLabel:
 
 
 class TestLabelEventPhase2:
-    def _build_event_dir_with_y(
+    def _build_lines_df_with_y(
         self,
-        tmp_path: Path,
         gk_x: float,
         line_xys: dict[int, list[tuple[float, float]]],
         ball_xy: list[tuple[float, float]],
-    ) -> tuple[Path, str]:
-        team = "Away"
+    ) -> tuple[pd.DataFrame, str]:
+        team = "away"
         rows = []
         for f_idx, (bx, by) in enumerate(ball_xy):
-            row: dict[str, object] = {
-                "frame": float(f_idx),
-                "Period": 1.0,
-                "Time [s]": float(f_idx) * 0.04,
-            }
-            row[f"{team}_0_x"] = gk_x
-            row[f"{team}_0_y"] = 0.0
-            row[f"{team}_0_line"] = 0.0
-            player_num = 1
+            row: dict[str, object] = {"period": 1, "time_s": float(f_idx) * 0.04}
+            row[f"{team}_1_x"] = gk_x
+            row[f"{team}_1_y"] = 0.0
+            row[f"{team}_1_line"] = 0.0
+            player_num = 2
             for leak_line, xys in line_xys.items():
                 for x, y in xys:
                     row[f"{team}_{player_num}_x"] = x
@@ -840,41 +839,33 @@ class TestLabelEventPhase2:
                     player_num += 1
             row["ball_x"] = bx
             row["ball_y"] = by
-            row["line_count"] = float(len(line_xys))
+            row["line_count"] = len(line_xys)
             rows.append(row)
-        df = pd.DataFrame(rows)
-        event_dir = tmp_path / "0"
-        event_dir.mkdir()
-        df.to_csv(event_dir / "lines.csv", index=False)
-        return event_dir, team
+        return pd.DataFrame(rows), team
 
-    def test_line_breaking_has_direction_and_location(self, tmp_path: Path) -> None:
+    def test_line_breaking_has_direction_and_location(self) -> None:
         # Ball breaks line 1 (at x=3); players at y=[-3,3]; ball y=0 → Through
         # Ball ends in L2-zone → Inside/Outside
-        event_dir, team = self._build_event_dir_with_y(
-            tmp_path,
+        lines_df, team = self._build_lines_df_with_y(
             gk_x=40.0,
             line_xys={1: [(3.0, -3.0), (3.0, 3.0)], 2: [(15.0, -5.0), (15.0, 5.0)]},
             ball_xy=[(0.0, 0.0), (5.0, 0.0)],
         )
-        result = label_event(event_dir, team)
+        result = label_event(lines_df, team)
         assert result["is_line_breaking"] is True
         assert "direction_per_line" in result
         assert "location_after_break" in result
         assert isinstance(result["direction_per_line"], list)
         assert len(result["direction_per_line"]) == result["lines_broken_count"]
 
-    def test_nonbreaking_has_empty_direction_and_none_location(
-        self, tmp_path: Path
-    ) -> None:
+    def test_nonbreaking_has_empty_direction_and_none_location(self) -> None:
         # Ball stays in L1-zone (lines at x=10 and x=20; ball goes 0→5)
-        event_dir, team = self._build_event_dir_with_y(
-            tmp_path,
+        lines_df, team = self._build_lines_df_with_y(
             gk_x=40.0,
             line_xys={1: [(10.0, -3.0), (10.0, 3.0)], 2: [(20.0, -3.0), (20.0, 3.0)]},
             ball_xy=[(0.0, 0.0), (5.0, 0.0)],
         )
-        result = label_event(event_dir, team)
+        result = label_event(lines_df, team)
         assert result["is_line_breaking"] is False
         assert result["direction_per_line"] == []
         assert result["location_after_break"] is None

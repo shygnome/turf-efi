@@ -383,17 +383,24 @@ def compute_location_hull_vertices(
         return None
 
 
-def label_event(event_dir: Path, defending_team: str) -> dict[str, Any]:
+def label_event(lines_df: pd.DataFrame, defending_team: str) -> dict[str, Any]:
     """
     Compute line-break labels for a single pass event.
 
-    Reads lines.csv from event_dir. Uses the first frame for start line positions
-    and ball position, and the last frame for end line positions and ball position.
+    lines_df: the event clip's frames as returned by turf.efi.line.analyze_lines
+              (or fix_player_assignments) for defending_team — must contain
+              {defending_team}_{n}_x/y/_line columns plus ball_x and ball_y.
+              Not modified.
+
+    Uses the first frame for start line positions and ball position, and the
+    last frame for end line positions and ball position.
 
     Returns a dict suitable for merging into metadata.
+
+    Raises ValueError if lines_df is empty or has no GK (line=0) for the team.
     """
-    lines_path = event_dir / "lines.csv"
-    lines_df = pd.read_csv(lines_path)
+    if lines_df.empty:
+        raise ValueError("lines_df is empty; need at least one frame to label")
 
     attack_dir = detect_attack_direction(lines_df, defending_team)
 
@@ -464,7 +471,7 @@ def label_all_passes(
             continue
 
         try:
-            labels = label_event(event_dir, defending_team)
+            labels = label_event(pd.read_csv(lines_path), defending_team)
         except (ValueError, KeyError):
             label_rows.append(_skip_row)
             continue
