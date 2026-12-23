@@ -48,6 +48,9 @@ data/                 ← gitignored (real tracking data — never commit)
   raw/                ← original source files (PFF FC JSONL.bz2 + JSON)
   processed/          ← parquet outputs from save_match
   archived/           ← old CSV-based datasets kept for reference
+  ref/                ← source documents (FIFA post-match report PDFs) + extraction scripts
+reference/            ← committed reference figures extracted from published sources
+  fifa-wc2022-line-breaks/  ← FIFA WC 2022 line-break tables (README has attribution)
 ```
 
 ### Namespace package
@@ -217,6 +220,10 @@ Tests and experiments may use:
   document the exact download command in the notebook
 - Real / proprietary data — **never committed**; loaded from `data/` (gitignored);
   experiments that depend on real data note this in their first cell
+- Published aggregate figures (e.g. FIFA post-match report tables) — the
+  extracted numbers may be committed under `reference/<source>/` with a README
+  giving the source citation, attribution and licence terms. The source
+  documents themselves (PDFs) stay in `data/ref/` (gitignored)
 
 ---
 

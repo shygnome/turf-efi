@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M25,Japan,12,GONDA Shuichi,3,3,100,1,0,0,0,1,1,0,0,0,1,1,1,3,0,0
+M25,Japan,2,YAMANE Miki,9,7,77,0,0,0,0,2,2,0,4,1,2,2,5,8,0,1
+M25,Japan,4,ITAKURA Kou,6,5,83,0,0,0,0,2,1,0,3,0,1,5,0,5,0,1
+M25,Japan,5,NAGATOMO Yuto,13,10,76,0,0,0,0,2,5,2,4,0,2,8,3,13,0,0
+M25,Japan,6,ENDO Wataru,22,12,54,0,0,0,0,4,5,2,11,0,7,9,6,20,0,2
+M25,Japan,8,DOAN Ritsu,1,1,100,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0
+M25,Japan,13,MORITA Hidemasa,19,13,68,0,0,0,1,3,3,1,9,2,10,5,4,19,0,0
+M25,Japan,15,KAMADA Daichi,6,4,66,0,0,0,0,0,1,0,3,2,3,2,1,6,0,0
+M25,Japan,21,UEDA Ayase,3,1,33,0,0,0,0,0,0,1,1,1,1,1,1,3,0,0
+M25,Japan,22,YOSHIDA Maya,14,11,78,0,0,0,0,11,1,1,1,0,3,8,3,14,0,0
+M25,Japan,24,SOMA Yuki,6,3,50,0,0,0,0,1,2,0,2,1,2,2,2,4,1,1
+M25,Japan,9,MITOMA Kaoru,4,1,25,0,0,0,0,0,0,2,1,1,0,3,1,1,0,3
+M25,Japan,10,MINAMINO Takumi,2,0,0,0,0,0,0,0,0,0,2,0,0,1,1,1,1,0
+M25,Japan,14,ITO Junya,4,2,50,0,0,0,0,1,0,1,1,1,2,1,1,3,0,1
+M25,Japan,18,ASANO Takuma,1,1,100,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1
+M25,Japan,26,ITO Hiroki,14,13,92,1,0,0,0,3,3,0,6,1,2,10,2,14,0,0
+M25,Costa Rica,1,NAVAS Keylor,19,5,26,0,0,0,1,6,10,0,2,0,0,1,18,19,0,0
+M25,Costa Rica,4,FULLER Keysher,2,1,50,0,0,0,0,1,1,0,0,0,0,0,2,2,0,0
+M25,Costa Rica,5,BORGES Celso,19,13,68,0,0,1,0,4,4,2,8,0,7,5,7,17,2,0
+M25,Costa Rica,6,DUARTE Oscar,16,11,68,2,1,0,0,8,4,0,1,0,4,5,7,16,0,0
+M25,Costa Rica,7,CONTRERAS Anthony,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M25,Costa Rica,8,OVIEDO Bryan,6,4,66,0,0,0,0,2,3,0,1,0,2,3,1,6,0,0
+M25,Costa Rica,12,CAMPBELL Joel,12,9,75,0,0,0,0,1,6,0,5,0,4,5,3,9,1,2
+M25,Costa Rica,13,TORRES Gerson,1,1,100,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0
+M25,Costa Rica,15,CALVO Francisco,30,23,76,0,0,0,0,17,11,0,2,0,6,14,10,28,0,2
+M25,Costa Rica,17,TEJEDA Yeltsin,8,6,75,0,0,0,0,3,2,0,3,0,4,1,3,8,0,0
+M25,Costa Rica,19,WASTON Kendall,5,2,40,0,0,0,0,1,4,0,0,0,0,1,4,5,0,0
+M25,Costa Rica,2,CHACON Daniel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M25,Costa Rica,9,BENNETTE Jewison,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1
+M25,Costa Rica,14,SALAS Youstin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M25,Costa Rica,20,AGUILERA Brandon,1,1,100,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0

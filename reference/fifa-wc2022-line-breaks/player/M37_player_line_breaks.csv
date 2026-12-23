@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M37,Australia,1,RYAN Mathew,28,14,50,0,3,0,0,8,10,0,7,0,0,0,28,28,0,0
+M37,Australia,2,DEGENEK Milos,18,9,50,0,1,0,0,1,4,1,10,1,2,3,13,18,0,0
+M37,Australia,4,ROWLES Kye,12,6,50,0,0,0,1,1,8,0,2,0,5,2,5,12,0,0
+M37,Australia,7,LECKIE Mathew,5,3,60,0,0,0,1,0,4,0,0,0,1,0,4,5,0,0
+M37,Australia,13,MOOY Aaron,15,7,46,0,0,0,0,1,9,0,5,0,1,2,12,12,2,1
+M37,Australia,14,McGREE Riley,2,1,50,0,0,1,0,0,0,0,0,1,1,0,1,2,0,0
+M37,Australia,15,DUKE Mitchell,7,4,57,0,0,0,0,0,2,1,0,4,4,0,3,7,0,0
+M37,Australia,16,BEHICH Aziz,12,6,50,0,1,0,0,0,5,1,4,1,2,2,8,10,0,2
+M37,Australia,19,SOUTTAR Harry,6,2,33,0,0,0,0,0,3,0,3,0,2,0,4,6,0,0
+M37,Australia,22,IRVINE Jackson,6,6,100,0,0,0,0,2,2,1,1,0,1,2,3,6,0,0
+M37,Australia,23,GOODWIN Craig,4,2,50,0,0,0,0,0,3,0,0,1,1,0,3,4,0,0
+M37,Australia,8,WRIGHT Bailey,3,2,66,0,0,0,0,0,1,2,0,0,0,0,3,3,0,0
+M37,Australia,9,MACLAREN Jamie,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0
+M37,Australia,10,HRUSTIC Ajdin,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M37,Australia,26,BACCUS Keanu,4,2,50,0,0,0,0,0,2,0,2,0,2,2,0,2,0,2
+M37,Denmark,1,SCHMEICHEL Kasper,12,6,50,0,1,0,0,2,7,0,2,0,1,0,11,12,0,0
+M37,Denmark,2,ANDERSEN Joachim,41,29,70,0,0,0,0,16,13,6,5,1,6,17,18,41,0,0
+M37,Denmark,5,MAEHLE Joakim,13,8,61,0,0,1,0,3,5,2,2,0,3,5,5,13,0,0
+M37,Denmark,6,CHRISTENSEN Andreas,20,19,95,0,0,0,0,13,2,0,5,0,4,11,5,20,0,0
+M37,Denmark,7,JENSEN Mathias,4,3,75,0,0,0,0,0,1,0,3,0,3,1,0,4,0,0
+M37,Denmark,9,BRAITHWAITE Martin,2,1,50,0,0,0,0,0,0,1,1,0,0,0,2,2,0,0
+M37,Denmark,10,ERIKSEN Christian,19,17,89,0,1,0,0,0,4,1,12,1,8,3,8,18,1,0
+M37,Denmark,11,SKOV OLSEN Andreas,6,3,50,0,0,0,0,0,4,1,1,0,2,3,1,6,0,0
+M37,Denmark,13,KRISTENSEN Rasmus,15,14,93,0,1,0,0,6,5,1,1,1,3,9,3,15,0,0
+M37,Denmark,23,HOJBJERG Pierre-Emile,23,19,82,0,1,0,0,8,5,0,9,0,7,8,8,23,0,0
+M37,Denmark,25,LINDSTROM Jesper,8,8,100,0,0,0,0,0,3,2,1,2,5,3,0,5,0,3
+M37,Denmark,12,DOLBERG Kasper,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M37,Denmark,14,DAMSGAARD Mikkel,4,3,75,0,0,0,0,1,0,1,2,0,1,2,1,4,0,0
+M37,Denmark,21,CORNELIUS Andreas,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M37,Denmark,24,SKOV Robert,2,2,100,0,0,0,0,0,0,0,2,0,0,2,0,2,0,0
+M37,Denmark,26,BAH Alexander,14,8,57,0,0,0,0,5,2,0,6,1,4,4,6,11,3,0

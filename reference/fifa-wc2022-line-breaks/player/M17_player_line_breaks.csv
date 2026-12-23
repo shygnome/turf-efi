@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M17,Wales,1,HENNESSEY Wayne,10,8,80,0,0,0,0,7,2,0,1,0,4,1,5,10,0,0
+M17,Wales,3,WILLIAMS Neco,20,12,60,0,0,1,0,3,10,1,4,1,2,7,11,19,1,0
+M17,Wales,4,DAVIES Ben,29,22,75,0,1,0,0,10,5,4,8,1,5,10,14,28,1,0
+M17,Wales,5,MEPHAM Chris,17,14,82,1,0,1,0,6,6,1,2,0,7,2,8,16,0,1
+M17,Wales,6,RODON Joe,7,5,71,0,1,0,0,3,2,0,1,0,5,0,2,6,0,1
+M17,Wales,8,WILSON Harry,7,3,42,0,0,0,0,0,6,0,1,0,4,1,2,7,0,0
+M17,Wales,10,RAMSEY Aaron,15,9,60,0,0,0,0,3,5,2,4,1,4,5,6,15,0,0
+M17,Wales,11,BALE Gareth,8,3,37,0,1,0,0,0,5,0,2,0,4,2,2,8,0,0
+M17,Wales,13,MOORE Kieffer,5,2,40,0,0,1,0,0,3,0,1,0,0,1,4,5,0,0
+M17,Wales,14,ROBERTS Connor,9,7,77,0,0,0,0,3,2,1,3,0,2,3,4,9,0,0
+M17,Wales,15,AMPADU Ethan,26,20,76,0,0,0,0,4,12,1,9,0,7,9,10,22,1,3
+M17,Wales,12,WARD Danny,3,2,66,0,0,0,0,2,0,0,1,0,0,0,3,3,0,0
+M17,Wales,7,ALLEN Joe,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+M17,Wales,9,JOHNSON Brennan,1,1,100,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1
+M17,Wales,20,JAMES Daniel,5,2,40,0,1,0,0,0,1,2,0,1,2,2,1,3,0,2
+M17,IR Iran,24,HOSSEINI Hossein,19,7,36,1,2,0,1,4,8,1,2,0,2,1,16,19,0,0
+M17,IR Iran,3,HAJISAFI Ehsan,11,8,72,0,0,0,1,1,6,2,1,0,3,2,6,7,2,2
+M17,IR Iran,5,MOHAMMADI Milad,15,9,60,1,1,0,0,3,7,1,2,0,2,4,9,14,0,1
+M17,IR Iran,6,EZATOLAHI Saeid,12,8,66,0,0,1,0,4,3,1,3,0,3,2,7,11,1,0
+M17,IR Iran,8,POURALIGANJI Morteza,13,6,46,0,0,0,1,6,4,0,2,0,3,2,8,13,0,0
+M17,IR Iran,9,TAREMI Mehdi,5,3,60,0,0,0,0,0,2,2,0,1,2,3,0,4,0,1
+M17,IR Iran,17,GHOLIZADEH Ali,4,3,75,0,0,1,0,0,1,1,1,0,2,1,1,3,1,0
+M17,IR Iran,19,HOSSEINI Majid,14,9,64,0,1,0,0,11,1,0,1,0,3,6,5,14,0,0
+M17,IR Iran,20,AZMOUN Sardar,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
+M17,IR Iran,21,NOOROLLAHI Ahmad,6,4,66,0,0,1,0,1,1,1,2,0,1,3,2,5,0,1
+M17,IR Iran,23,REZAEIAN Ramin,26,12,46,0,0,1,1,4,9,4,5,2,2,8,16,23,2,1
+M17,IR Iran,7,JAHANBAKHSH Alireza,2,2,100,0,0,0,0,1,0,0,1,0,1,1,0,2,0,0
+M17,IR Iran,10,ANSARIFARD Karim,1,1,100,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0
+M17,IR Iran,15,CHESHMI Rouzbeh,1,1,100,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0
+M17,IR Iran,16,TORABI Mehdi,4,3,75,0,0,0,0,0,1,1,2,0,1,2,1,4,0,0
+M17,IR Iran,18,KARIMI Ali,2,2,100,0,0,0,1,0,0,0,0,1,0,0,2,2,0,0

@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M49,Netherlands,23,NOPPERT Andries,16,5,31,2,0,1,0,3,10,0,0,0,0,1,15,16,0,0
+M49,Netherlands,2,TIMBER Jurrien,14,10,71,0,0,0,0,10,3,0,1,0,1,9,4,14,0,0
+M49,Netherlands,4,VAN DIJK Virgil,11,7,63,0,1,0,1,7,1,0,1,0,2,3,6,11,0,0
+M49,Netherlands,5,AKE Nathan,11,10,90,0,0,0,0,10,0,0,1,0,3,6,2,11,0,0
+M49,Netherlands,8,GAKPO Cody,9,6,66,0,0,0,0,0,5,2,1,1,5,3,1,7,0,2
+M49,Netherlands,10,DEPAY Memphis,7,4,57,0,0,0,0,0,3,3,0,1,3,4,0,4,0,3
+M49,Netherlands,14,KLAASSEN Davy,3,3,100,0,0,0,0,0,3,0,0,0,2,1,0,3,0,0
+M49,Netherlands,15,DE ROON Marten,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M49,Netherlands,17,BLIND Daley,14,10,71,0,2,0,0,3,4,3,2,0,3,5,6,14,0,0
+M49,Netherlands,21,DE JONG Frenkie,14,13,92,0,1,0,0,1,8,1,3,0,10,4,0,13,0,1
+M49,Netherlands,22,DUMFRIES Denzel,15,7,46,0,0,0,0,3,9,3,0,0,0,6,9,13,0,2
+M49,Netherlands,3,DE LIGT Matthijs,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M49,Netherlands,7,BERGWIJN Steven,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M49,Netherlands,19,WEGHORST Wout,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M49,Netherlands,20,KOOPMEINERS Teun,8,6,75,0,0,0,0,2,5,1,0,0,3,2,3,8,0,0
+M49,Netherlands,25,SIMONS Xavi,4,3,75,0,0,1,0,0,2,1,0,0,2,2,0,4,0,0
+M49,USA,1,TURNER Matt,8,4,50,0,0,0,0,4,4,0,0,0,2,0,6,8,0,0
+M49,USA,2,DEST Sergino,7,6,85,0,0,0,0,1,1,1,2,2,2,3,2,5,1,1
+M49,USA,3,ZIMMERMAN Walker,14,11,78,1,0,0,0,3,5,0,5,0,4,3,7,14,0,0
+M49,USA,4,ADAMS Tyler,23,20,86,0,0,1,0,9,3,1,6,3,10,7,6,22,1,0
+M49,USA,5,ROBINSON Antonee,21,15,71,0,1,0,0,4,4,2,10,0,4,7,10,20,1,0
+M49,USA,6,MUSAH Yunus,11,6,54,0,1,0,0,0,2,3,2,3,5,4,2,10,0,1
+M49,USA,8,McKENNIE Weston,13,11,84,0,0,0,0,1,2,4,5,1,4,3,6,13,0,0
+M49,USA,9,FERREIRA Jesus,1,1,100,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0
+M49,USA,10,PULISIC Christian,12,6,50,0,0,1,0,0,0,4,6,1,4,3,5,10,1,1
+M49,USA,13,REAM Tim,19,15,78,0,0,0,1,10,2,0,6,0,12,4,3,18,0,1
+M49,USA,21,WEAH Timothy,3,3,100,0,0,0,0,1,1,0,1,0,1,2,0,3,0,0
+M49,USA,7,REYNA Giovanni,8,5,62,0,0,0,0,0,2,0,6,0,2,3,3,6,0,2
+M49,USA,11,AARONSON Brenden,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M49,USA,16,MORRIS Jordan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M49,USA,19,WRIGHT Haji,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M49,USA,22,YEDLIN DeAndre,1,1,100,0,0,0,0,0,0,0,0,1,1,0,0,1,0,0

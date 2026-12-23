@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M13,Switzerland,1,SOMMER Yann,8,5,62,3,2,0,0,1,1,0,1,0,2,1,5,8,0,0
+M13,Switzerland,3,WIDMER Silvan,15,11,73,0,0,0,0,1,8,0,4,2,1,8,6,15,0,0
+M13,Switzerland,4,ELVEDI Nico,16,15,93,0,1,0,0,11,1,0,3,0,10,4,2,16,0,0
+M13,Switzerland,5,AKANJI Manuel,25,21,84,1,0,0,0,9,4,1,10,0,12,8,5,24,0,1
+M13,Switzerland,7,EMBOLO Breel,4,2,50,0,0,0,0,0,2,0,2,0,4,0,0,3,0,1
+M13,Switzerland,8,FREULER Remo,13,11,84,0,0,1,1,4,3,0,4,0,7,4,2,13,0,0
+M13,Switzerland,10,XHAKA Granit,13,9,69,0,0,0,1,1,7,2,2,0,6,3,4,13,0,0
+M13,Switzerland,13,RODRIGUEZ Ricardo,19,15,78,0,2,0,0,3,5,1,8,0,4,8,7,18,1,0
+M13,Switzerland,15,SOW Djibril,5,5,100,0,0,0,0,1,2,0,1,1,2,2,1,5,0,0
+M13,Switzerland,17,VARGAS Ruben,9,6,66,0,0,0,0,0,3,1,2,3,5,3,1,7,0,2
+M13,Switzerland,23,SHAQIRI Xherdan,16,10,62,0,0,0,0,0,7,1,3,5,7,6,3,14,2,0
+M13,Switzerland,9,SEFEROVIC Haris,1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0
+M13,Switzerland,18,COEMERT Eray,1,1,100,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0
+M13,Switzerland,19,OKAFOR Noah,2,1,50,0,0,0,0,0,0,1,1,0,0,1,1,2,0,0
+M13,Switzerland,20,FREI Fabian,2,1,50,0,0,0,0,0,2,0,0,0,1,0,1,2,0,0
+M13,Switzerland,25,RIEDER Fabian,2,0,0,0,0,0,0,0,1,0,0,1,0,1,1,2,0,0
+M13,Cameroon,23,ONANA Andre,19,5,26,0,1,1,0,5,8,1,3,0,2,0,17,19,0,0
+M13,Cameroon,3,NKOULOU Nicolas,12,7,58,1,0,0,0,4,6,0,1,0,4,1,7,12,0,0
+M13,Cameroon,8,ZAMBO ANGUISSA Andre-Frank,13,10,76,0,0,0,0,6,1,2,4,0,6,4,3,13,0,0
+M13,Cameroon,12,TOKO EKAMBI Karl,6,5,83,0,0,0,0,0,1,0,3,2,2,2,2,6,0,0
+M13,Cameroon,13,CHOUPO-MOTING Eric Maxim,3,2,66,0,0,0,0,0,0,1,2,0,2,0,1,3,0,0
+M13,Cameroon,14,OUM GOUET Samuel,14,12,85,0,0,0,0,7,3,1,3,0,7,4,3,14,0,0
+M13,Cameroon,18,HONGLA Martin,11,10,90,0,1,1,0,1,3,1,4,0,6,3,2,11,0,0
+M13,Cameroon,19,FAI Collins,26,15,57,0,1,0,0,3,7,1,11,3,7,10,9,23,3,0
+M13,Cameroon,20,MBEUMO Bryan,7,2,28,0,0,0,0,0,3,0,3,1,1,0,6,4,3,0
+M13,Cameroon,21,CASTELLETTO Jean-Charles,16,12,75,0,0,0,0,7,4,0,5,0,3,7,6,15,1,0
+M13,Cameroon,25,TOLO Nouhou,6,4,66,0,0,0,0,1,1,0,2,2,0,2,4,5,1,0
+M13,Cameroon,5,ONDOUA Gael,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M13,Cameroon,6,MOUMI NGAMALEU Nicolas,2,1,50,0,0,0,0,0,1,0,1,0,0,1,1,2,0,0
+M13,Cameroon,7,NKOUDOU Georges-Kevin,1,1,100,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+M13,Cameroon,10,ABOUBAKAR Vincent,2,1,50,0,0,0,0,0,1,0,0,1,2,0,0,2,0,0

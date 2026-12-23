@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M06,Denmark,1,SCHMEICHEL Kasper,11,6,54,0,0,0,0,5,5,0,1,0,1,0,10,11,0,0
+M06,Denmark,2,ANDERSEN Joachim,22,16,72,0,0,1,0,10,4,2,5,0,5,11,6,22,0,0
+M06,Denmark,4,KJAER Simon,10,9,90,0,0,0,0,5,2,2,1,0,3,3,4,10,0,0
+M06,Denmark,5,MAEHLE Joakim,10,7,70,0,0,0,0,2,4,1,2,1,1,5,4,8,1,1
+M06,Denmark,6,CHRISTENSEN Andreas,12,11,91,1,0,0,0,6,2,0,3,0,4,6,2,12,0,0
+M06,Denmark,8,DELANEY Thomas,6,6,100,0,1,0,0,1,3,0,1,0,1,4,1,6,0,0
+M06,Denmark,10,ERIKSEN Christian,10,8,80,0,0,0,0,3,2,0,5,0,3,5,2,9,1,0
+M06,Denmark,11,SKOV OLSEN Andreas,5,4,80,0,0,0,0,0,2,1,1,1,4,0,1,4,1,0
+M06,Denmark,12,DOLBERG Kasper,3,3,100,0,0,1,0,0,2,0,0,0,1,2,0,3,0,0
+M06,Denmark,13,KRISTENSEN Rasmus,12,7,58,0,0,0,0,2,3,1,4,2,2,6,4,11,1,0
+M06,Denmark,23,HOJBJERG Pierre-Emile,22,19,86,0,0,0,1,8,4,2,7,0,8,10,4,22,0,0
+M06,Denmark,7,JENSEN Mathias,11,8,72,0,0,0,1,3,4,1,1,1,4,3,4,11,0,0
+M06,Denmark,14,DAMSGAARD Mikkel,10,7,70,0,0,0,0,0,4,2,2,2,2,4,4,10,0,0
+M06,Denmark,21,CORNELIUS Andreas,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M06,Denmark,25,LINDSTROM Jesper,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M06,Tunisia,16,DAHMEN Aymen,16,6,37,0,1,1,0,5,3,2,4,0,1,0,15,16,0,0
+M06,Tunisia,3,TALBI Montassar,12,9,75,0,1,0,0,8,3,0,0,0,2,5,5,12,0,0
+M06,Tunisia,4,MERIAH Yassine,12,4,33,0,1,0,0,3,2,1,5,0,2,1,9,12,0,0
+M06,Tunisia,6,BRONN Dylan,15,7,46,0,0,0,1,5,7,0,2,0,2,6,7,14,0,1
+M06,Tunisia,7,MSAKNI Youssef,11,7,63,0,0,0,0,2,4,3,1,1,5,3,3,10,0,1
+M06,Tunisia,9,JEBALI Issam,3,2,66,0,0,0,0,0,2,1,0,0,1,0,2,3,0,0
+M06,Tunisia,14,LAIDOUNI Aissa,18,13,72,0,1,0,0,4,5,1,7,0,9,5,4,17,1,0
+M06,Tunisia,17,SKHIRI Ellyes,12,9,75,1,0,0,0,2,4,0,5,0,9,3,0,11,0,1
+M06,Tunisia,20,DRAGER Mohamed,5,3,60,0,0,0,0,2,2,1,0,0,1,1,3,5,0,0
+M06,Tunisia,24,ABDI Ali,17,8,47,0,0,0,0,2,8,3,4,0,1,7,9,16,0,1
+M06,Tunisia,25,SLIMANE Anis,4,2,50,0,0,0,0,0,1,0,1,2,0,2,2,4,0,0
+M06,Tunisia,8,MEJBRI Hannibal,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M06,Tunisia,11,KHENISSI Taha Yassine,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
+M06,Tunisia,13,SASSI Ferjani,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+M06,Tunisia,21,KECHRIDA Wajdi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M06,Tunisia,23,SLITI Naim,3,3,100,0,0,0,0,1,0,0,2,0,1,2,0,2,0,1

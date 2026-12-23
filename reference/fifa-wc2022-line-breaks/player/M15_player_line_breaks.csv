@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M15,Portugal,22,DIOGO COSTA,4,2,50,0,0,0,0,1,2,1,0,0,0,0,4,4,0,0
+M15,Portugal,4,RUBEN DIAS,16,14,87,0,0,0,0,13,2,0,1,0,2,12,2,16,0,0
+M15,Portugal,5,RAPHAEL GUERREIRO,18,13,72,0,1,0,0,3,8,0,5,1,3,8,7,15,1,2
+M15,Portugal,7,CRISTIANO RONALDO,4,2,50,0,0,0,0,0,2,2,0,0,2,2,0,4,0,0
+M15,Portugal,8,BRUNO FERNANDES,22,19,86,0,0,1,0,1,7,5,6,2,11,5,6,20,1,1
+M15,Portugal,10,BERNARDO SILVA,13,9,69,0,0,0,0,4,5,2,2,0,5,5,3,7,1,5
+M15,Portugal,11,JOAO FELIX,5,3,60,0,0,0,0,0,1,1,2,1,3,2,0,5,0,0
+M15,Portugal,13,DANILO PEREIRA,23,18,78,0,0,0,0,16,4,1,2,0,3,15,5,22,0,1
+M15,Portugal,18,RUBEN NEVES,18,17,94,0,0,0,0,10,2,2,4,0,7,9,2,18,0,0
+M15,Portugal,20,JOAO CANCELO,13,9,69,0,0,0,0,3,4,2,2,2,5,6,2,10,1,2
+M15,Portugal,25,OTAVIO,12,7,58,0,0,1,0,4,2,2,2,1,3,4,5,12,0,0
+M15,Portugal,6,JOAO PALHINHA,1,1,100,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+M15,Portugal,14,WILLIAM CARVALHO,8,8,100,0,0,0,0,1,2,0,4,1,4,4,0,8,0,0
+M15,Portugal,15,RAFAEL LEAO,1,1,100,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1
+M15,Portugal,17,JOAO MARIO,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M15,Portugal,26,GONCALO RAMOS,2,2,100,0,0,0,0,0,2,0,0,0,1,1,0,2,0,0
+M15,Ghana,1,ZIGI Lawrence Ati,9,3,33,0,0,0,2,3,0,0,4,0,0,1,8,9,0,0
+M15,Ghana,4,SALISU Mohammed,20,11,55,1,0,0,0,7,7,1,4,0,3,6,11,19,0,1
+M15,Ghana,5,PARTEY Thomas,14,11,78,0,0,0,1,3,1,0,8,1,7,3,4,12,0,2
+M15,Ghana,10,AYEW Andre,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M15,Ghana,17,RAHMAN Baba,14,8,57,0,0,1,0,1,4,5,3,0,7,2,5,13,1,0
+M15,Ghana,18,AMARTEY Daniel,22,17,77,1,0,1,0,12,3,0,5,0,13,5,4,22,0,0
+M15,Ghana,19,WILLIAMS Inaki,1,1,100,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0
+M15,Ghana,20,KUDUS Mohammed,8,7,87,0,0,0,0,0,6,0,2,0,4,4,0,5,0,3
+M15,Ghana,21,ABDUL SAMED Salis,9,7,77,0,2,0,0,2,1,1,3,0,6,2,1,9,0,0
+M15,Ghana,23,DJIKU Alexander,6,3,50,0,1,0,0,2,2,0,1,0,1,1,4,6,0,0
+M15,Ghana,26,SEIDU Alidu,2,2,100,0,0,0,0,2,0,0,0,0,1,0,1,1,0,1
+M15,Ghana,2,LAMPTEY Tariq,4,2,50,0,0,0,0,2,2,0,0,0,2,1,1,4,0,0
+M15,Ghana,8,KYEREH Daniel-Kofi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M15,Ghana,9,AYEW Jordan,1,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M15,Ghana,11,BUKARI Osman,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0
+M15,Ghana,25,SEMENYO Antoine,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M56,Portugal,22,DIOGO COSTA,19,7,36,0,0,1,0,8,9,1,0,0,2,1,16,19,0,0
+M56,Portugal,2,DIOGO DALOT,8,6,75,0,0,0,0,2,5,0,0,1,2,3,3,7,0,1
+M56,Portugal,3,PEPE,16,9,56,1,0,0,0,7,4,1,3,0,4,5,7,16,0,0
+M56,Portugal,4,RUBEN DIAS,14,10,71,1,0,0,1,8,2,2,0,0,2,7,5,14,0,0
+M56,Portugal,5,RAPHAEL GUERREIRO,11,9,81,1,1,0,0,3,4,0,2,0,1,4,6,10,0,1
+M56,Portugal,8,BRUNO FERNANDES,4,2,50,0,0,0,1,0,2,0,1,0,2,0,2,4,0,0
+M56,Portugal,10,BERNARDO SILVA,6,5,83,0,0,0,1,1,1,1,1,1,3,2,1,4,0,2
+M56,Portugal,11,JOAO FELIX,12,9,75,0,0,0,0,0,10,2,0,0,6,2,4,10,1,1
+M56,Portugal,14,WILLIAM CARVALHO,21,18,85,0,0,2,0,11,6,0,1,1,7,11,3,21,0,0
+M56,Portugal,25,OTAVIO,7,4,57,0,0,0,0,0,1,1,5,0,3,1,3,7,0,0
+M56,Portugal,26,GONCALO RAMOS,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M56,Portugal,7,CRISTIANO RONALDO,2,2,100,0,0,1,0,0,0,1,0,0,0,2,0,2,0,0
+M56,Portugal,15,RAFAEL LEAO,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M56,Portugal,16,VITINHA,2,2,100,0,0,0,0,0,2,0,0,0,1,1,0,2,0,0
+M56,Portugal,18,RUBEN NEVES,3,3,100,0,0,0,0,2,0,0,1,0,2,1,0,3,0,0
+M56,Portugal,21,RICARDO HORTA,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
+M56,Switzerland,1,SOMMER Yann,9,6,66,0,0,0,0,7,2,0,0,0,2,3,4,9,0,0
+M56,Switzerland,2,FERNANDES Edimilson,12,9,75,0,0,0,0,3,3,1,4,1,3,4,5,12,0,0
+M56,Switzerland,5,AKANJI Manuel,19,14,73,0,1,0,0,5,7,1,5,0,6,5,8,18,0,1
+M56,Switzerland,7,EMBOLO Breel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M56,Switzerland,8,FREULER Remo,6,3,50,0,0,0,0,0,2,2,1,1,2,3,1,6,0,0
+M56,Switzerland,10,XHAKA Granit,24,18,75,0,0,0,0,10,6,0,6,2,10,7,7,24,0,0
+M56,Switzerland,13,RODRIGUEZ Ricardo,21,18,85,0,0,0,0,12,5,1,3,0,3,16,2,21,0,0
+M56,Switzerland,15,SOW Djibril,5,4,80,0,0,0,0,0,3,0,1,1,0,3,2,4,0,1
+M56,Switzerland,17,VARGAS Ruben,5,1,20,0,0,0,0,0,2,0,2,1,1,3,1,2,1,2
+M56,Switzerland,22,SCHAER Fabian,7,3,42,1,0,0,1,1,3,1,0,0,2,0,5,7,0,0
+M56,Switzerland,23,SHAQIRI Xherdan,10,8,80,0,0,0,0,0,3,2,5,0,3,4,3,10,0,0
+M56,Switzerland,6,ZAKARIA Denis,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M56,Switzerland,9,SEFEROVIC Haris,3,2,66,0,0,0,0,0,0,1,1,1,1,1,1,3,0,0
+M56,Switzerland,18,COEMERT Eray,8,7,87,1,0,0,0,4,1,0,2,0,3,3,2,7,0,1
+M56,Switzerland,19,OKAFOR Noah,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M56,Switzerland,26,JASHARI Ardon,1,1,100,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0

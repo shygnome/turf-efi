@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M16,Brazil,1,ALISSON,5,2,40,1,1,0,0,2,1,0,0,0,1,0,4,5,0,0
+M16,Brazil,2,DANILO,23,16,69,0,0,1,0,9,7,0,5,1,2,12,9,22,1,0
+M16,Brazil,3,THIAGO SILVA,21,19,90,2,1,0,0,12,3,0,2,1,10,6,5,21,0,0
+M16,Brazil,4,MARQUINHOS,10,8,80,0,0,0,0,4,2,0,3,1,3,4,3,10,0,0
+M16,Brazil,5,CASEMIRO,22,19,86,0,0,0,0,4,4,2,12,0,12,5,5,22,0,0
+M16,Brazil,6,ALEX SANDRO,28,23,82,0,1,0,0,10,6,0,11,0,3,18,7,26,1,1
+M16,Brazil,7,LUCAS PAQUETA,11,9,81,0,0,0,0,2,4,0,4,1,6,4,1,11,0,0
+M16,Brazil,9,RICHARLISON,4,2,50,0,0,0,0,0,1,1,1,1,4,0,0,4,0,0
+M16,Brazil,10,NEYMAR,14,11,78,0,0,0,0,0,4,0,9,1,4,10,0,13,0,1
+M16,Brazil,11,RAPHINHA,5,4,80,0,1,0,0,0,2,0,0,2,2,2,1,5,0,0
+M16,Brazil,20,VINICIUS JUNIOR,2,1,50,0,0,0,0,0,0,0,1,1,0,1,1,1,0,1
+M16,Brazil,8,FRED,4,1,25,0,0,0,0,1,1,2,0,0,2,1,1,4,0,0
+M16,Brazil,18,GABRIEL JESUS,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M16,Brazil,19,ANTONY,4,4,100,0,0,0,0,0,3,0,1,0,0,4,0,4,0,0
+M16,Brazil,21,RODRYGO,6,6,100,0,0,0,0,1,2,1,2,0,2,4,0,5,0,1
+M16,Brazil,26,GABRIEL MARTINELLI,1,1,100,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1
+M16,Serbia,23,MILINKOVIC-SAVIC Vanja,20,12,60,0,0,0,0,6,8,2,3,1,2,1,17,20,0,0
+M16,Serbia,2,PAVLOVIC Strahinja,10,7,70,0,0,2,0,4,4,0,0,0,3,4,3,8,0,2
+M16,Serbia,4,MILENKOVIC Nikola,9,8,88,0,0,1,0,6,2,0,0,0,3,3,3,9,0,0
+M16,Serbia,5,VELJKOVIC Milos,7,7,100,0,0,0,0,3,2,0,2,0,3,2,2,7,0,0
+M16,Serbia,8,GUDELJ Nemanja,9,8,88,0,0,0,0,5,1,0,3,0,5,3,1,9,0,0
+M16,Serbia,9,MITROVIC Aleksandar,3,3,100,0,1,0,0,0,0,2,0,0,0,0,3,3,0,0
+M16,Serbia,10,TADIC Dusan,9,4,44,0,0,0,0,0,5,0,2,2,2,2,5,8,1,0
+M16,Serbia,14,ZIVKOVIC Andrija,6,2,33,0,0,0,0,3,2,1,0,0,1,1,4,5,1,0
+M16,Serbia,16,LUKIC Sasa,7,6,85,0,0,0,0,4,2,0,1,0,5,2,0,7,0,0
+M16,Serbia,20,MILINKOVIC-SAVIC Sergej,11,8,72,0,0,0,0,1,3,1,4,2,6,1,4,11,0,0
+M16,Serbia,25,MLADENOVIC Filip,7,3,42,0,0,0,0,2,3,0,2,0,2,1,4,7,0,0
+M16,Serbia,6,MAKSIMOVIC Nemanja,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M16,Serbia,7,RADONJIC Nemanja,5,2,40,0,1,0,1,0,0,0,0,3,0,4,1,2,0,3
+M16,Serbia,18,VLAHOVIC Dusan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M16,Serbia,22,LAZOVIC Darko,2,1,50,0,0,0,0,0,0,0,2,0,2,0,0,2,0,0
+M16,Serbia,24,ILIC Ivan,2,2,100,0,0,0,0,2,0,0,0,0,0,2,0,2,0,0
