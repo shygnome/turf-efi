@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M43,Japan,12,GONDA Shuichi,16,6,37,1,0,1,0,3,4,1,5,1,3,0,13,16,0,0
+M43,Japan,3,TANIGUCHI Shogo,8,8,100,0,0,0,0,6,2,0,0,0,3,5,0,8,0,0
+M43,Japan,4,ITAKURA Kou,5,4,80,0,1,0,0,3,1,0,0,0,3,0,2,5,0,0
+M43,Japan,5,NAGATOMO Yuto,2,1,50,0,1,0,0,1,0,0,0,0,1,1,0,2,0,0
+M43,Japan,11,KUBO Takefusa,4,3,75,0,0,0,0,0,1,1,0,2,1,2,1,4,0,0
+M43,Japan,13,MORITA Hidemasa,9,5,55,0,0,0,1,2,3,0,3,0,4,3,2,8,0,1
+M43,Japan,14,ITO Junya,7,6,85,0,0,0,1,3,0,0,2,1,5,0,2,7,0,0
+M43,Japan,15,KAMADA Daichi,7,4,57,0,0,0,0,0,4,1,2,0,2,3,2,6,0,1
+M43,Japan,17,TANAKA Ao,9,2,22,0,0,0,0,0,4,0,4,1,4,1,4,9,0,0
+M43,Japan,22,YOSHIDA Maya,5,4,80,0,0,0,0,1,3,0,1,0,1,1,3,5,0,0
+M43,Japan,25,MAEDA Daizen,1,1,100,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0
+M43,Japan,6,ENDO Wataru,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M43,Japan,8,DOAN Ritsu,3,2,66,0,0,0,0,0,0,0,1,2,0,1,2,1,2,0
+M43,Japan,9,MITOMA Kaoru,3,3,100,0,0,0,0,0,1,1,1,0,0,2,1,2,0,1
+M43,Japan,16,TOMIYASU Takehiro,2,1,50,0,0,0,0,1,0,0,1,0,0,1,1,2,0,0
+M43,Japan,18,ASANO Takuma,1,1,100,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M43,Spain,23,SIMON Unai,4,4,100,0,0,0,0,4,0,0,0,0,0,2,2,4,0,0
+M43,Spain,2,AZPILICUETA Cesar,11,10,90,0,0,0,0,2,1,0,8,0,0,9,2,11,0,0
+M43,Spain,4,TORRES Pau,28,18,64,0,0,0,0,10,1,1,16,0,15,8,5,27,0,1
+M43,Spain,5,BUSQUETS Sergio,16,13,81,0,0,0,0,1,4,0,11,0,12,4,0,16,0,0
+M43,Spain,7,MORATA Alvaro,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0
+M43,Spain,9,GAVI,5,4,80,0,0,0,0,1,0,2,2,0,2,3,0,5,0,0
+M43,Spain,12,WILLIAMS Nico,1,1,100,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0
+M43,Spain,14,BALDE Alejandro,8,6,75,0,0,0,1,4,1,1,1,0,0,5,3,8,0,0
+M43,Spain,16,RODRI,25,20,80,1,0,0,0,4,2,0,16,2,4,17,4,25,0,0
+M43,Spain,21,OLMO Dani,7,6,85,0,0,0,0,0,2,1,1,3,2,5,0,5,0,2
+M43,Spain,26,PEDRI,35,29,82,0,0,0,0,0,0,2,32,1,9,22,4,35,0,0
+M43,Spain,10,ASENSIO Marco,8,5,62,0,0,0,0,0,2,0,5,1,3,2,3,8,0,0
+M43,Spain,11,TORRES Ferran,2,2,100,0,0,0,0,0,0,1,0,1,1,1,0,1,0,1
+M43,Spain,18,ALBA Jordi,6,4,66,0,0,0,0,1,0,0,4,1,1,4,1,5,1,0
+M43,Spain,20,CARVAJAL Dani,11,9,81,0,0,0,0,1,1,0,9,0,0,7,4,11,0,0
+M43,Spain,25,FATI Ansu,1,1,100,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0

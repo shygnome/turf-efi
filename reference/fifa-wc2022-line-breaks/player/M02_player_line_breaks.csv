@@ -1,0 +1,31 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M02,Senegal,16,MENDY Edouard,7,4,57,0,0,1,0,2,3,0,1,0,0,0,7,7,0,0
+M02,Senegal,3,KOULIBALY Kalidou,14,10,71,1,0,0,0,4,5,1,3,0,6,1,7,14,0,0
+M02,Senegal,4,CISSE Pape Abou,14,9,64,0,0,0,1,8,4,0,0,1,1,4,9,14,0,0
+M02,Senegal,5,GUEYE Idrissa Gana,10,9,90,0,0,0,1,2,6,0,1,0,6,3,1,10,0,0
+M02,Senegal,6,MENDY Nampalys,14,8,57,0,0,0,0,2,5,3,3,1,4,4,6,13,0,1
+M02,Senegal,8,KOUYATE Cheikhou,5,3,60,0,0,0,0,1,2,1,0,1,3,0,2,4,1,0
+M02,Senegal,9,DIA Boulaye,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M02,Senegal,15,DIATTA Krepin,8,6,75,0,0,0,1,0,0,3,3,1,1,7,0,8,0,0
+M02,Senegal,18,SARR Ismaila,3,1,33,0,0,0,0,0,1,1,1,0,2,0,1,2,0,1
+M02,Senegal,21,SABALY Youssouf,13,9,69,0,1,0,0,1,2,0,7,2,1,7,5,12,1,0
+M02,Senegal,22,DIALLO Abdou,14,4,28,1,0,0,0,1,8,2,2,0,1,5,8,10,3,1
+M02,Senegal,7,JACKSON Nicolas,2,2,100,0,0,0,0,1,0,1,0,0,0,2,0,2,0,0
+M02,Senegal,14,JAKOBS Ismail,4,4,100,0,0,0,0,0,2,0,2,0,1,1,2,2,1,1
+M02,Senegal,20,DIENG Bamba,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M02,Senegal,26,GUEYE Pape,2,1,50,0,0,0,1,0,1,0,0,0,0,0,2,2,0,0
+M02,Netherlands,23,NOPPERT Andries,8,4,50,0,0,1,0,5,0,0,2,0,1,0,7,8,0,0
+M02,Netherlands,3,DE LIGT Matthijs,12,11,91,0,0,0,0,7,4,0,1,0,0,7,5,12,0,0
+M02,Netherlands,4,VAN DIJK Virgil,11,6,54,0,0,0,0,6,3,0,1,1,1,6,4,11,0,0
+M02,Netherlands,5,AKE Nathan,18,15,83,1,0,0,0,8,2,2,5,0,2,12,4,18,0,0
+M02,Netherlands,7,BERGWIJN Steven,8,3,37,0,0,0,0,1,2,3,0,2,3,3,2,6,0,2
+M02,Netherlands,8,GAKPO Cody,6,4,66,0,0,0,0,1,1,0,2,2,1,3,2,2,2,2
+M02,Netherlands,11,BERGHUIS Steven,14,11,78,0,0,0,0,3,2,0,7,2,7,3,4,13,0,1
+M02,Netherlands,17,BLIND Daley,19,10,52,0,0,0,0,3,10,1,4,1,1,8,10,19,0,0
+M02,Netherlands,18,JANSSEN Vincent,2,1,50,0,0,0,0,0,1,0,0,1,1,0,1,2,0,0
+M02,Netherlands,21,DE JONG Frenkie,19,16,84,1,0,0,0,2,4,1,9,2,10,4,5,18,1,0
+M02,Netherlands,22,DUMFRIES Denzel,11,4,36,0,0,0,0,0,5,4,2,0,3,2,6,9,1,1
+M02,Netherlands,10,DEPAY Memphis,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M02,Netherlands,14,KLAASSEN Davy,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M02,Netherlands,15,DE ROON Marten,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M02,Netherlands,20,KOOPMEINERS Teun,2,2,100,0,0,0,0,0,2,0,0,0,1,0,1,1,1,0

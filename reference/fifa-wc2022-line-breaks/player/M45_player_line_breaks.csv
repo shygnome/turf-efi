@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M45,Ghana,1,ZIGI Lawrence Ati,11,6,54,2,0,1,0,5,2,0,1,0,3,0,8,11,0,0
+M45,Ghana,4,SALISU Mohammed,24,13,54,0,2,1,1,10,5,2,3,0,1,13,10,23,0,1
+M45,Ghana,5,PARTEY Thomas,29,20,68,0,0,0,0,11,13,1,3,1,13,11,5,27,0,2
+M45,Ghana,9,AYEW Jordan,2,2,100,0,0,0,0,0,1,0,1,0,1,1,0,2,0,0
+M45,Ghana,10,AYEW Andre,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M45,Ghana,17,RAHMAN Baba,15,8,53,0,2,0,0,3,7,0,2,1,0,9,6,14,1,0
+M45,Ghana,18,AMARTEY Daniel,19,17,89,3,1,0,0,11,3,0,1,0,9,7,3,19,0,0
+M45,Ghana,19,WILLIAMS Inaki,3,1,33,0,0,0,0,0,0,0,3,0,2,1,0,3,0,0
+M45,Ghana,20,KUDUS Mohammed,5,4,80,0,1,1,0,0,3,0,0,0,2,3,0,2,0,3
+M45,Ghana,21,ABDUL SAMED Salis,14,11,78,0,0,0,0,9,2,0,3,0,2,6,6,12,1,1
+M45,Ghana,26,SEIDU Alidu,21,12,57,0,0,0,0,3,9,1,6,2,1,7,13,17,2,2
+M45,Ghana,7,ISSAHAKU Fatawu,1,1,100,0,0,0,1,0,0,0,0,0,0,0,1,1,0,0
+M45,Ghana,8,KYEREH Daniel-Kofi,6,4,66,0,0,0,0,0,3,2,1,0,0,4,2,6,0,0
+M45,Ghana,11,BUKARI Osman,1,1,100,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0
+M45,Ghana,22,SULEMANA Kamaldeen,4,3,75,0,0,0,0,0,2,0,2,0,1,2,1,1,1,2
+M45,Ghana,25,SEMENYO Antoine,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M45,Uruguay,23,ROCHET Sergio,13,5,38,0,0,0,0,5,6,0,2,0,1,0,12,13,0,0
+M45,Uruguay,2,GIMENEZ Jose Maria,8,7,87,0,0,0,0,6,0,0,1,1,2,4,2,8,0,0
+M45,Uruguay,6,BENTANCUR Rodrigo,7,7,100,0,0,0,0,2,3,0,2,0,3,3,1,6,0,1
+M45,Uruguay,8,PELLISTRI Facundo,3,2,66,0,0,0,0,0,1,2,0,0,1,1,1,2,0,1
+M45,Uruguay,9,SUAREZ Luis,5,4,80,0,0,0,0,0,2,2,1,0,3,2,0,3,0,2
+M45,Uruguay,10,DE ARRASCAETA Giorgian,10,4,40,0,0,0,2,0,4,2,2,0,2,2,6,9,1,0
+M45,Uruguay,11,NUNEZ Darwin,4,1,25,0,0,1,0,0,0,2,0,1,2,1,1,1,1,2
+M45,Uruguay,13,VARELA Guillermo,18,8,44,0,0,0,0,5,5,2,3,3,0,6,12,18,0,0
+M45,Uruguay,15,VALVERDE Federico,28,24,85,0,0,1,0,6,7,3,9,2,8,14,6,27,1,0
+M45,Uruguay,16,OLIVERA Mathias,11,11,100,0,0,0,0,5,2,0,3,1,7,2,2,11,0,0
+M45,Uruguay,19,COATES Sebastian,14,12,85,0,0,0,0,8,2,0,4,0,5,6,3,14,0,0
+M45,Uruguay,5,VECINO Matias,13,9,69,0,0,0,0,4,4,0,5,0,8,3,2,13,0,0
+M45,Uruguay,7,DE LA CRUZ Nicolas,3,3,100,0,0,0,0,0,3,0,0,0,0,3,0,3,0,0
+M45,Uruguay,18,GOMEZ Maxi,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M45,Uruguay,21,CAVANI Edinson,1,1,100,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M45,Uruguay,24,CANOBBIO Agustin,2,0,0,0,0,0,0,0,0,0,1,1,0,1,1,0,1,1

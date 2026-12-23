@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M18,Qatar,22,MESHAAL BARSHAM,11,7,63,0,3,0,0,4,3,1,0,0,1,0,10,11,0,0
+M18,Qatar,2,PEDRO MIGUEL,11,6,54,0,1,1,0,2,3,1,3,0,0,4,7,11,0,0
+M18,Qatar,3,ABDELKARIM HASSAN,21,15,71,0,1,0,0,8,7,3,2,0,8,5,8,20,0,1
+M18,Qatar,10,HASSAN ALHAYDOS,6,5,83,0,0,0,0,1,3,0,2,0,3,3,0,5,0,1
+M18,Qatar,11,AKRAM AFIF,17,15,88,0,0,0,0,4,6,1,5,1,2,8,7,12,2,3
+M18,Qatar,12,KARIM BOUDIAF,9,7,77,0,0,1,0,2,4,0,1,1,4,3,2,9,0,0
+M18,Qatar,14,HOMAM AHMED,8,4,50,0,0,0,0,0,4,1,2,1,1,3,4,7,0,1
+M18,Qatar,16,BOUALEM KHOUKHI,21,16,76,0,1,0,0,13,6,0,1,0,5,1,15,20,0,1
+M18,Qatar,17,ISMAIL MOHAMAD,7,4,57,0,0,0,0,0,2,1,3,1,2,2,3,5,1,1
+M18,Qatar,19,ALMOEZ ALI,3,2,66,0,0,0,0,0,2,1,0,0,2,0,1,3,0,0
+M18,Qatar,23,ASSIM MADIBO,13,10,76,0,0,0,0,4,7,0,2,0,7,3,3,12,0,1
+M18,Qatar,4,MOHAMMED WAAD,3,2,66,0,0,0,0,1,0,0,2,0,2,0,1,2,1,0
+M18,Qatar,5,TAREK SALMAN,3,1,33,0,0,0,0,1,1,0,1,0,1,0,2,3,0,0
+M18,Qatar,6,ABDULAZIZ HATEM,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M18,Qatar,9,MOHAMMED MUNTARI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M18,Senegal,16,MENDY Edouard,12,6,50,1,1,0,1,3,3,2,1,0,0,2,10,12,0,0
+M18,Senegal,3,KOULIBALY Kalidou,14,7,50,0,0,0,0,5,5,0,4,0,0,6,8,14,0,0
+M18,Senegal,5,GUEYE Idrissa Gana,16,13,81,0,0,0,0,3,5,1,7,0,6,8,2,14,1,1
+M18,Senegal,6,MENDY Nampalys,8,8,100,0,0,0,0,3,2,1,2,0,1,4,3,8,0,0
+M18,Senegal,9,DIA Boulaye,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M18,Senegal,14,JAKOBS Ismail,23,13,56,0,0,0,0,5,8,0,9,1,1,10,12,19,4,0
+M18,Senegal,15,DIATTA Krepin,6,3,50,0,0,0,0,0,1,1,2,2,1,3,2,3,2,1
+M18,Senegal,18,SARR Ismaila,5,3,60,0,0,1,0,0,0,0,3,1,4,1,0,4,0,1
+M18,Senegal,19,DIEDHIOU Famara,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M18,Senegal,21,SABALY Youssouf,22,18,81,0,0,0,1,9,4,4,3,1,4,12,6,19,0,3
+M18,Senegal,22,DIALLO Abdou,25,17,68,0,1,0,1,8,8,1,6,0,5,13,7,25,0,0
+M18,Senegal,4,CISSE Pape Abou,4,2,50,0,1,0,0,1,2,0,0,0,0,0,4,4,0,0
+M18,Senegal,11,CISS Pathe,1,1,100,0,0,0,0,1,0,0,0,0,1,0,0,1,0,0
+M18,Senegal,13,NDIAYE Iliman,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M18,Senegal,17,SARR Pape Matar,3,3,100,0,0,0,0,0,0,1,2,0,1,1,1,2,1,0
+M18,Senegal,20,DIENG Bamba,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

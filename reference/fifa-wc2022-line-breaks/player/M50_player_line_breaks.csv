@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M50,Argentina,23,MARTINEZ Emiliano,9,5,55,0,0,0,0,5,2,1,0,1,1,1,7,9,0,0
+M50,Argentina,7,DE PAUL Rodrigo,16,14,87,0,0,0,0,1,5,1,6,3,11,2,3,15,1,0
+M50,Argentina,8,ACUNA Marcos,16,9,56,0,1,0,0,5,8,0,1,1,2,4,10,14,1,1
+M50,Argentina,9,ALVAREZ Julian,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+M50,Argentina,10,MESSI Lionel,15,11,73,0,0,0,0,1,4,1,9,0,9,5,1,14,1,0
+M50,Argentina,13,ROMERO Cristian,20,18,90,1,0,0,0,11,4,0,4,0,9,8,3,19,0,1
+M50,Argentina,17,GOMEZ Alejandro,5,5,100,0,0,0,0,0,1,0,4,0,1,2,2,5,0,0
+M50,Argentina,19,OTAMENDI Nicolas,19,16,84,3,0,0,0,12,0,0,4,0,3,15,1,18,0,1
+M50,Argentina,20,MAC ALLISTER Alexis,6,4,66,0,0,0,0,1,1,2,2,0,5,1,0,6,0,0
+M50,Argentina,24,FERNANDEZ Enzo,21,19,90,0,0,0,0,8,4,0,8,1,10,5,6,21,0,0
+M50,Argentina,26,MOLINA Nahuel,12,10,83,0,1,0,0,5,3,0,3,0,4,6,2,12,0,0
+M50,Argentina,3,TAGLIAFICO Nicolas,3,2,66,0,0,0,0,1,1,1,0,0,0,0,3,3,0,0
+M50,Argentina,4,MONTIEL Gonzalo,1,1,100,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0
+M50,Argentina,14,PALACIOS Exequiel,1,1,100,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0
+M50,Argentina,22,MARTINEZ Lautaro,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M50,Argentina,25,MARTINEZ Lisandro,7,6,85,0,0,0,0,4,0,1,1,1,1,3,3,7,0,0
+M50,Australia,1,RYAN Mathew,13,5,38,1,2,1,0,6,3,0,0,0,0,2,11,13,0,0
+M50,Australia,2,DEGENEK Milos,9,6,66,0,1,0,0,2,6,0,0,0,1,2,6,9,0,0
+M50,Australia,4,ROWLES Kye,10,9,90,0,0,0,0,6,3,0,1,0,2,5,3,10,0,0
+M50,Australia,7,LECKIE Mathew,3,2,66,0,0,0,1,1,1,0,0,0,2,0,1,3,0,0
+M50,Australia,13,MOOY Aaron,16,14,87,0,0,0,0,7,4,2,3,0,1,6,9,16,0,0
+M50,Australia,14,McGREE Riley,5,4,80,0,0,0,0,0,3,0,1,1,3,2,0,5,0,0
+M50,Australia,15,DUKE Mitchell,3,0,0,0,0,0,1,0,1,1,0,0,0,0,3,3,0,0
+M50,Australia,16,BEHICH Aziz,11,6,54,0,2,0,0,0,7,0,1,1,3,2,6,10,0,1
+M50,Australia,19,SOUTTAR Harry,17,15,88,1,0,0,0,11,4,1,0,0,1,10,6,16,0,1
+M50,Australia,22,IRVINE Jackson,6,4,66,1,0,0,0,1,3,1,0,0,3,0,3,6,0,0
+M50,Australia,26,BACCUS Keanu,5,2,40,0,0,0,0,2,1,2,0,0,2,2,1,5,0,0
+M50,Australia,5,KARACIC Fran,7,5,71,0,0,0,1,1,3,0,2,0,0,1,6,7,0,0
+M50,Australia,9,MACLAREN Jamie,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0
+M50,Australia,10,HRUSTIC Ajdin,3,2,66,0,0,0,0,1,2,0,0,0,0,1,2,2,0,1
+M50,Australia,21,KUOL Garang,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M50,Australia,23,GOODWIN Craig,3,1,33,0,0,0,0,1,0,0,2,0,0,1,2,1,2,0

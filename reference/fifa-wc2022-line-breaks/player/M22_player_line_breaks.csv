@@ -1,0 +1,30 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M22,Poland,1,SZCZESNY Wojciech,25,10,40,0,0,1,0,3,11,0,10,0,0,1,24,25,0,0
+M22,Poland,2,CASH Matty,12,7,58,0,0,0,0,3,5,0,2,2,0,2,10,11,1,0
+M22,Poland,6,BIELIK Krystian,3,3,100,0,0,0,0,0,2,0,1,0,2,0,1,3,0,0
+M22,Poland,7,MILIK Arkadiusz,2,2,100,0,0,0,0,0,1,0,0,1,1,0,1,2,0,0
+M22,Poland,9,LEWANDOWSKI Robert,5,4,80,0,0,0,1,0,1,3,0,0,1,1,3,4,0,1
+M22,Poland,10,KRYCHOWIAK Grzegorz,9,6,66,0,0,0,0,0,3,2,1,3,2,1,6,8,0,1
+M22,Poland,14,KIWIOR Jakub,9,6,66,0,0,0,0,0,5,1,3,0,0,2,7,9,0,0
+M22,Poland,15,GLIK Kamil,4,3,75,0,0,0,0,2,1,0,1,0,1,1,2,4,0,0
+M22,Poland,18,BERESZYNSKI Bartosz,13,5,38,0,0,0,0,3,1,4,4,1,0,4,9,11,1,1
+M22,Poland,20,ZIELINSKI Piotr,6,5,83,0,0,0,0,2,2,0,1,1,3,2,1,6,0,0
+M22,Poland,24,FRANKOWSKI Przemyslaw,9,7,77,0,0,0,0,1,2,2,4,0,2,4,3,9,0,0
+M22,Poland,13,KAMINSKI Jakub,5,5,100,0,0,0,0,0,2,0,3,0,2,2,1,5,0,0
+M22,Poland,23,PIATEK Krzysztof,1,0,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0
+M22,Saudi Arabia,21,MOHAMMED ALOWAIS,4,2,50,0,0,0,0,2,1,0,1,0,0,1,3,4,0,0
+M22,Saudi Arabia,4,ABDULELAH ALAMRI,23,18,78,1,0,0,0,9,9,2,2,0,2,11,10,21,1,1
+M22,Saudi Arabia,5,ALI ALBULAYHI,14,10,71,0,0,0,0,7,5,0,2,0,6,6,2,14,0,0
+M22,Saudi Arabia,6,MOHAMMED ALBURAYK,16,13,81,0,0,0,0,6,3,0,6,1,0,10,6,15,1,0
+M22,Saudi Arabia,8,ABDULELAH ALMALKI,15,10,66,0,0,0,0,5,2,2,4,2,6,6,3,15,0,0
+M22,Saudi Arabia,9,FERAS ALBRIKAN,4,3,75,0,0,0,0,1,0,1,1,1,0,3,1,2,0,2
+M22,Saudi Arabia,10,SALEM ALDAWSARI,19,12,63,0,0,0,0,2,9,2,4,2,10,6,3,18,0,1
+M22,Saudi Arabia,11,SALEH ALSHEHRI,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M22,Saudi Arabia,12,SAUD ABDULHAMID,24,22,91,0,1,0,0,7,9,3,3,1,2,17,5,20,0,4
+M22,Saudi Arabia,16,SAMI ALNAJI,4,4,100,0,0,0,0,0,1,0,2,1,2,1,1,4,0,0
+M22,Saudi Arabia,23,MOHAMED KANNO,26,23,88,0,0,0,0,5,4,4,11,2,10,11,5,25,0,1
+M22,Saudi Arabia,2,SULTAN ALGHANNAM,1,1,100,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0
+M22,Saudi Arabia,18,NAWAF ALABID,5,1,20,0,0,0,0,0,1,1,2,1,3,0,2,2,1,2
+M22,Saudi Arabia,19,HATAN BAHBRI,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M22,Saudi Arabia,20,ABDULRAHMAN ALOBUD,2,0,0,0,0,0,0,0,0,1,1,0,0,2,0,1,0,1
+M22,Saudi Arabia,24,NASSER ALDAWSARI,2,2,100,0,1,0,0,0,0,0,1,0,1,1,0,2,0,0

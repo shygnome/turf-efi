@@ -1,0 +1,33 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M26,Belgium,1,COURTOIS Thibaut,3,1,33,0,0,0,0,0,3,0,0,0,0,0,3,3,0,0
+M26,Belgium,2,ALDERWEIRELD Toby,19,18,94,2,0,0,0,10,2,0,4,1,4,12,3,19,0,0
+M26,Belgium,5,VERTONGHEN Jan,6,5,83,1,0,0,0,2,1,0,2,0,3,2,1,6,0,0
+M26,Belgium,6,WITSEL Axel,12,11,91,0,0,1,0,3,2,0,5,1,6,6,0,11,0,1
+M26,Belgium,7,DE BRUYNE Kevin,25,14,56,0,0,0,0,1,7,4,11,2,12,4,9,23,1,1
+M26,Belgium,10,HAZARD Eden,7,6,85,0,0,0,0,0,7,0,0,0,1,5,1,6,0,1
+M26,Belgium,15,MEUNIER Thomas,13,8,61,0,0,0,1,1,3,2,6,0,3,7,3,12,1,0
+M26,Belgium,16,HAZARD Thorgan,4,3,75,0,0,0,0,0,2,0,1,1,2,1,1,4,0,0
+M26,Belgium,18,ONANA Amadou,8,7,87,0,0,0,0,2,3,0,3,0,7,1,0,8,0,0
+M26,Belgium,21,CASTAGNE Timothy,14,12,85,0,0,0,0,7,3,0,4,0,6,7,1,13,0,1
+M26,Belgium,23,BATSHUAYI Michy,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M26,Belgium,8,TIELEMANS Youri,4,4,100,0,0,0,0,2,1,0,1,0,2,1,1,4,0,0
+M26,Belgium,9,LUKAKU Romelu,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M26,Belgium,14,MERTENS Dries,2,1,50,0,0,0,0,0,2,0,0,0,1,0,1,2,0,0
+M26,Belgium,17,TROSSARD Leandro,5,3,60,0,1,0,1,0,1,0,2,0,1,2,2,4,0,1
+M26,Belgium,22,DE KETELAERE Charles,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0
+M26,Morocco,12,EL KAJOUI Munir,13,6,46,0,1,0,0,5,3,0,4,0,0,0,13,13,0,0
+M26,Morocco,2,HAKIMI Achraf,19,13,68,0,0,0,1,11,6,0,0,1,5,6,8,18,1,0
+M26,Morocco,3,MAZRAOUI Noussair,8,8,100,0,1,0,0,4,3,0,0,0,0,5,3,8,0,0
+M26,Morocco,4,AMRABAT Sofyan,10,8,80,0,1,0,0,6,1,0,2,0,4,5,1,8,0,2
+M26,Morocco,5,AGUERD Nayef,15,12,80,0,0,0,0,9,3,1,1,1,3,6,6,14,0,1
+M26,Morocco,6,SAISS Romain,9,8,88,0,1,0,0,3,0,1,4,0,3,3,3,7,0,2
+M26,Morocco,7,ZIYECH Hakim,12,8,66,0,0,0,0,2,4,3,3,0,3,6,3,7,2,3
+M26,Morocco,8,OUNAHI Azzedine,4,2,50,0,0,0,0,0,2,0,2,0,1,1,2,4,0,0
+M26,Morocco,15,AMALLAH Selim,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M26,Morocco,17,BOUFAL Sofiane,7,7,100,0,0,0,0,0,3,1,2,1,2,2,3,5,0,2
+M26,Morocco,19,EN-NESYRI Youssef,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M26,Morocco,9,HAMDALLAH Abderrazak,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M26,Morocco,11,SABIRI Abdelhamid,2,2,100,0,0,0,0,0,1,0,0,1,1,0,1,1,1,0
+M26,Morocco,14,ABOUKHLAL Zakaria,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0
+M26,Morocco,18,EL YAMIQ Jawad,1,1,100,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M26,Morocco,25,ATTIAT-ALLAH Yahya,2,1,50,0,0,0,0,0,2,0,0,0,1,0,1,2,0,0

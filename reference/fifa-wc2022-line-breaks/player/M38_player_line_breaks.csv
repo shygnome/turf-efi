@@ -1,0 +1,31 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M38,Tunisia,16,DAHMEN Aymen,8,3,37,0,0,0,0,4,3,0,1,0,0,1,7,8,0,0
+M38,Tunisia,3,TALBI Montassar,12,11,91,0,1,0,0,6,1,0,3,1,3,6,3,12,0,0
+M38,Tunisia,4,MERIAH Yassine,16,13,81,0,0,0,0,10,5,0,0,1,3,9,4,15,1,0
+M38,Tunisia,5,GHANDRI Nader,5,3,60,0,0,0,0,4,0,1,0,0,3,1,1,5,0,0
+M38,Tunisia,10,KHAZRI Wahbi,5,4,80,0,0,0,1,1,2,0,1,0,0,3,2,4,0,1
+M38,Tunisia,12,MAALOUL Ali,25,15,60,0,1,0,0,4,11,5,3,1,2,8,15,20,5,0
+M38,Tunisia,14,LAIDOUNI Aissa,8,7,87,0,0,0,0,0,4,1,2,1,4,4,0,8,0,0
+M38,Tunisia,15,BEN ROMDHANE Mohamed Ali,4,4,100,0,0,0,0,1,3,0,0,0,1,2,1,4,0,0
+M38,Tunisia,17,SKHIRI Ellyes,15,11,73,0,0,0,0,2,8,3,1,1,12,2,1,14,0,1
+M38,Tunisia,21,KECHRIDA Wajdi,13,9,69,0,1,0,1,2,6,2,1,0,0,4,9,13,0,0
+M38,Tunisia,25,SLIMANE Anis,4,1,25,0,0,0,0,0,2,1,1,0,1,1,2,3,1,0
+M38,Tunisia,9,JEBALI Issam,1,1,100,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0
+M38,Tunisia,18,CHAALELI Ghaylen,1,1,100,0,0,0,0,0,0,0,1,0,0,1,0,1,0,0
+M38,Tunisia,24,ABDI Ali,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M38,France,16,MANDANDA Steve,12,3,25,1,0,0,0,3,5,1,2,0,1,0,11,12,0,0
+M38,France,3,DISASI Axel,12,10,83,0,1,0,0,2,5,0,3,1,0,7,5,12,0,0
+M38,France,4,VARANE Raphael,11,10,90,1,0,0,0,5,1,1,3,0,5,4,2,11,0,0
+M38,France,6,GUENDOUZI Matteo,5,5,100,0,0,0,0,1,1,0,3,0,1,4,0,5,0,0
+M38,France,8,TCHOUAMENI Aurelien,11,8,72,0,0,0,0,2,1,0,8,0,7,2,2,8,2,1
+M38,France,12,KOLO MUANI Randal,4,1,25,0,0,0,0,0,1,2,1,0,2,2,0,1,0,3
+M38,France,13,FOFANA Youssouf,4,4,100,0,0,0,0,1,2,0,1,0,2,2,0,3,0,1
+M38,France,15,VERETOUT Jordan,4,4,100,0,0,0,0,2,1,0,1,0,3,1,0,4,0,0
+M38,France,20,COMAN Kingsley,3,3,100,0,0,0,0,1,1,0,1,0,2,1,0,1,0,2
+M38,France,24,KONATE Ibrahima,8,8,100,1,0,0,0,3,0,0,4,0,3,3,2,8,0,0
+M38,France,25,CAMAVINGA Eduardo,17,13,76,0,0,0,1,6,3,0,7,0,4,9,4,15,1,1
+M38,France,7,GRIEZMANN Antoine,10,10,100,0,0,0,0,1,1,0,7,1,4,5,1,9,0,1
+M38,France,10,MBAPPE Kylian,5,3,60,0,0,0,0,0,0,0,3,2,1,2,2,3,0,2
+M38,France,11,DEMBELE Ousmane,5,2,40,0,0,0,0,0,0,0,4,1,0,2,3,3,2,0
+M38,France,14,RABIOT Adrien,5,5,100,0,0,0,0,0,1,0,4,0,1,4,0,4,0,1
+M38,France,17,SALIBA William,4,4,100,0,0,0,0,2,0,0,2,0,2,2,0,4,0,0

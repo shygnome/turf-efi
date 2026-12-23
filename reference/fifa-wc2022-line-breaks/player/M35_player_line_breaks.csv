@@ -1,0 +1,30 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M35,Ecuador,1,GALINDEZ Hernan,20,5,25,1,2,1,0,2,7,0,7,0,0,1,19,20,0,0
+M35,Ecuador,2,TORRES Felix,17,11,64,0,0,0,0,8,4,0,5,0,10,1,6,17,0,0
+M35,Ecuador,3,HINCAPIE Piero,21,17,80,0,0,0,0,11,5,0,5,0,2,12,7,21,0,0
+M35,Ecuador,7,ESTUPINAN Pervis,12,11,91,0,1,0,0,4,3,1,2,1,4,3,5,8,3,1
+M35,Ecuador,8,GRUEZO Carlos,2,2,100,0,0,0,0,2,0,0,0,0,0,0,2,2,0,0
+M35,Ecuador,11,ESTRADA Michael,2,0,0,0,0,0,1,0,0,0,0,1,0,1,1,2,0,0
+M35,Ecuador,13,VALENCIA Enner,3,2,66,0,0,0,0,1,1,1,0,0,1,2,0,2,0,1
+M35,Ecuador,17,PRECIADO Angelo,7,5,71,0,1,0,0,2,2,0,2,0,2,2,3,6,0,1
+M35,Ecuador,19,PLATA Gonzalo,9,3,33,0,0,0,0,2,1,3,3,0,4,0,5,5,3,1
+M35,Ecuador,21,FRANCO Alan,1,1,100,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0
+M35,Ecuador,23,CAICEDO Moises,8,6,75,0,0,0,0,0,4,1,3,0,5,1,2,8,0,0
+M35,Ecuador,5,CIFUENTES Jose,12,6,50,0,0,0,0,3,4,0,4,1,4,5,3,9,2,1
+M35,Ecuador,16,SARMIENTO Jeremy,2,1,50,0,0,0,0,0,0,0,2,0,0,0,2,1,1,0
+M35,Ecuador,24,REASCO Djorkaeff,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M35,Ecuador,25,POROZO Jackson,2,1,50,0,0,0,0,0,0,0,2,0,0,1,1,2,0,0
+M35,Senegal,16,MENDY Edouard,14,3,21,0,1,1,0,6,6,0,0,0,0,0,14,14,0,0
+M35,Senegal,3,KOULIBALY Kalidou,11,8,72,0,0,0,0,8,2,1,0,0,2,2,7,11,0,0
+M35,Senegal,5,GUEYE Idrissa Gana,7,4,57,0,0,0,0,0,1,0,4,2,1,3,3,3,3,1
+M35,Senegal,9,DIA Boulaye,2,0,0,0,0,0,0,0,0,2,0,0,1,1,0,1,0,1
+M35,Senegal,11,CISS Pathe,8,7,87,0,0,1,0,1,1,0,4,1,3,2,3,7,0,1
+M35,Senegal,13,NDIAYE Iliman,3,1,33,0,0,1,0,0,1,1,0,0,0,2,1,1,1,1
+M35,Senegal,14,JAKOBS Ismail,16,10,62,0,0,1,0,3,5,2,5,0,1,4,11,13,3,0
+M35,Senegal,18,SARR Ismaila,9,6,66,0,0,0,0,1,4,1,2,1,2,4,3,5,1,3
+M35,Senegal,21,SABALY Youssouf,18,15,83,0,0,0,1,3,4,4,6,0,5,9,4,13,0,5
+M35,Senegal,22,DIALLO Abdou,17,7,41,0,0,0,0,5,8,0,3,1,1,3,13,17,0,0
+M35,Senegal,26,GUEYE Pape,7,5,71,0,0,0,1,0,4,0,1,1,2,3,2,6,0,1
+M35,Senegal,4,CISSE Pape Abou,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M35,Senegal,6,MENDY Nampalys,4,3,75,0,0,1,0,1,0,1,1,0,3,0,1,4,0,0
+M35,Senegal,20,DIENG Bamba,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

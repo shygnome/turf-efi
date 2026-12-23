@@ -1,0 +1,30 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M14,Uruguay,23,ROCHET Sergio,6,2,33,0,0,0,0,3,2,0,0,1,0,1,5,6,0,0
+M14,Uruguay,2,GIMENEZ Jose Maria,20,13,65,0,0,0,0,4,5,3,8,0,3,7,10,20,0,0
+M14,Uruguay,3,GODIN Diego,8,5,62,0,0,0,0,2,4,1,1,0,0,2,6,8,0,0
+M14,Uruguay,5,VECINO Matias,7,5,71,0,0,0,0,1,3,0,2,1,3,1,3,7,0,0
+M14,Uruguay,6,BENTANCUR Rodrigo,17,12,70,0,2,1,0,6,3,1,4,0,8,3,6,16,0,1
+M14,Uruguay,8,PELLISTRI Facundo,3,2,66,0,0,0,0,0,1,0,1,1,1,2,0,1,0,2
+M14,Uruguay,9,SUAREZ Luis,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M14,Uruguay,11,NUNEZ Darwin,4,3,75,0,0,0,0,0,2,2,0,0,1,3,0,1,0,3
+M14,Uruguay,15,VALVERDE Federico,16,13,81,0,0,0,0,2,5,0,8,1,3,7,6,14,1,1
+M14,Uruguay,16,OLIVERA Mathias,15,11,73,0,0,1,0,5,4,1,4,0,3,3,9,14,1,0
+M14,Uruguay,22,CACERES Martin,15,10,66,0,0,0,0,4,4,1,4,2,0,5,10,15,0,0
+M14,Uruguay,7,DE LA CRUZ Nicolas,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M14,Uruguay,13,VARELA Guillermo,1,1,100,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M14,Uruguay,17,VINA Matias,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,0,0
+M14,Uruguay,21,CAVANI Edinson,1,1,100,0,0,0,0,0,0,0,1,0,1,0,0,1,0,0
+M14,Korea Republic,1,KIM Seunggyu,17,5,29,0,0,1,1,6,8,0,1,0,1,0,16,17,0,0
+M14,Korea Republic,3,KIM Jinsu,8,4,50,0,1,0,0,3,3,1,0,0,0,2,6,8,0,0
+M14,Korea Republic,4,KIM Minjae,20,15,75,1,0,1,0,10,4,1,1,2,2,10,8,19,0,1
+M14,Korea Republic,5,JUNG Wooyoung,14,12,85,0,0,0,0,5,4,1,4,0,6,4,4,14,0,0
+M14,Korea Republic,6,HWANG Inbeom,21,13,61,0,0,0,0,3,8,2,6,2,11,4,6,20,0,1
+M14,Korea Republic,7,SON Heungmin,4,0,0,0,0,0,1,0,3,0,0,0,0,1,3,4,0,0
+M14,Korea Republic,10,LEE Jaesung,3,3,100,0,0,0,0,0,2,0,1,0,1,2,0,3,0,0
+M14,Korea Republic,15,KIM Moonhwan,20,11,55,0,1,0,0,3,10,1,4,1,1,5,14,17,1,2
+M14,Korea Republic,16,HWANG Uijo,1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M14,Korea Republic,17,NA Sangho,2,0,0,0,0,0,0,0,0,2,0,0,0,1,1,2,0,0
+M14,Korea Republic,19,KIM Younggwon,21,14,66,0,0,0,0,12,6,1,2,0,5,7,9,21,0,0
+M14,Korea Republic,9,CHO Guesung,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M14,Korea Republic,13,SON Junho,4,3,75,0,0,0,1,0,3,0,0,0,3,0,1,4,0,0
+M14,Korea Republic,18,LEE Kangin,3,2,66,0,0,0,0,0,1,0,2,0,2,0,1,3,0,0

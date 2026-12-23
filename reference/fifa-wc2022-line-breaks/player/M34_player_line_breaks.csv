@@ -1,0 +1,34 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M34,IR Iran,1,BEIRANVAND Alireza,14,5,35,1,2,0,0,5,4,0,2,0,0,0,14,14,0,0
+M34,IR Iran,3,HAJISAFI Ehsan,19,11,57,0,0,0,1,7,4,1,4,2,6,9,4,17,1,1
+M34,IR Iran,5,MOHAMMADI Milad,3,3,100,0,0,0,0,1,2,0,0,0,0,3,0,3,0,0
+M34,IR Iran,6,EZATOLAHI Saeid,16,9,56,0,0,0,0,2,3,3,6,2,5,1,10,13,2,1
+M34,IR Iran,8,POURALIGANJI Morteza,18,12,66,0,0,1,0,11,4,0,2,0,2,10,6,17,1,0
+M34,IR Iran,9,TAREMI Mehdi,2,2,100,0,0,0,0,0,1,1,0,0,1,0,1,2,0,0
+M34,IR Iran,17,GHOLIZADEH Ali,8,4,50,0,0,0,1,2,2,1,1,1,3,1,4,8,0,0
+M34,IR Iran,19,HOSSEINI Majid,14,10,71,0,0,0,0,8,6,0,0,0,1,5,8,14,0,0
+M34,IR Iran,20,AZMOUN Sardar,3,2,66,0,0,0,0,0,0,2,0,1,1,1,1,2,0,1
+M34,IR Iran,21,NOOROLLAHI Ahmad,7,4,57,0,1,0,0,0,2,1,2,1,4,2,1,6,0,1
+M34,IR Iran,23,REZAEIAN Ramin,15,9,60,0,0,1,0,4,8,0,2,0,1,6,8,14,1,0
+M34,IR Iran,10,ANSARIFARD Karim,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M34,IR Iran,13,KANANI Hossein,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M34,IR Iran,14,GHODDOS Saman,6,4,66,0,0,0,0,1,2,2,1,0,2,2,2,5,1,0
+M34,IR Iran,16,TORABI Mehdi,3,3,100,0,0,1,0,1,1,0,0,0,2,0,1,3,0,0
+M34,IR Iran,18,KARIMI Ali,3,3,100,0,0,0,0,0,2,0,1,0,1,2,0,3,0,0
+M34,IR Iran,25,JALALI Abolfazl,11,4,36,0,0,0,0,1,3,3,4,0,3,4,4,9,0,2
+M34,USA,1,TURNER Matt,13,9,69,0,1,2,1,6,3,0,0,0,2,1,10,13,0,0
+M34,USA,2,DEST Sergino,17,10,58,0,0,0,0,3,6,3,3,2,3,8,6,13,2,2
+M34,USA,4,ADAMS Tyler,17,15,88,1,0,0,0,4,5,0,7,0,11,3,3,17,0,0
+M34,USA,5,ROBINSON Antonee,17,7,41,0,0,0,0,2,6,2,6,1,0,4,13,16,0,1
+M34,USA,6,MUSAH Yunus,14,12,85,0,0,0,0,3,4,1,3,3,4,9,1,10,0,4
+M34,USA,8,McKENNIE Weston,18,15,83,0,0,0,0,3,3,2,7,3,7,5,6,18,0,0
+M34,USA,10,PULISIC Christian,4,3,75,0,0,0,0,0,1,1,1,1,1,0,3,3,1,0
+M34,USA,13,REAM Tim,17,15,88,0,0,2,0,9,4,0,2,0,3,8,6,16,0,1
+M34,USA,20,CARTER-VICKERS Cameron,10,10,100,1,0,0,0,4,3,0,2,0,2,5,3,10,0,0
+M34,USA,21,WEAH Timothy,6,5,83,0,0,0,0,0,3,0,3,0,2,4,0,6,0,0
+M34,USA,24,SARGENT Josh,1,1,100,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M34,USA,3,ZIMMERMAN Walker,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M34,USA,11,AARONSON Brenden,5,4,80,0,0,0,0,0,0,4,0,1,4,0,1,4,0,1
+M34,USA,18,MOORE Shaq,3,1,33,0,0,0,0,2,0,1,0,0,1,1,1,3,0,0
+M34,USA,19,WRIGHT Haji,1,1,100,0,0,0,0,0,0,1,0,0,1,0,0,1,0,0
+M34,USA,23,ACOSTA Kellyn,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

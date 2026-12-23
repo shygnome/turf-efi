@@ -1,0 +1,36 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M64,Argentina,23,MARTINEZ Emiliano,13,2,15,0,1,0,0,4,4,0,4,0,0,0,13,13,0,0
+M64,Argentina,3,TAGLIAFICO Nicolas,18,13,72,0,0,0,0,7,5,1,5,0,2,9,7,18,0,0
+M64,Argentina,7,DE PAUL Rodrigo,20,15,75,0,1,0,1,3,5,0,9,1,5,11,4,17,2,1
+M64,Argentina,9,ALVAREZ Julian,5,3,60,0,0,0,1,0,1,1,0,2,1,4,0,5,0,0
+M64,Argentina,10,MESSI Lionel,25,21,84,0,0,1,2,0,10,7,2,3,8,10,7,24,0,1
+M64,Argentina,11,DI MARIA Angel,5,3,60,0,0,0,0,0,2,1,0,2,1,4,0,2,0,3
+M64,Argentina,13,ROMERO Cristian,26,22,84,0,1,0,0,13,6,0,6,0,12,6,8,26,0,0
+M64,Argentina,19,OTAMENDI Nicolas,12,11,91,0,0,1,0,8,1,0,2,0,1,8,3,12,0,0
+M64,Argentina,20,MAC ALLISTER Alexis,15,11,73,0,0,0,0,1,9,2,3,0,7,6,2,14,0,1
+M64,Argentina,24,FERNANDEZ Enzo,29,21,72,0,0,0,0,8,7,4,8,2,11,6,12,29,0,0
+M64,Argentina,26,MOLINA Nahuel,16,10,62,0,0,0,0,3,1,1,9,2,5,2,9,15,1,0
+M64,Argentina,4,MONTIEL Gonzalo,1,1,100,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M64,Argentina,5,PAREDES Leandro,6,6,100,0,0,0,0,3,1,0,2,0,5,0,1,6,0,0
+M64,Argentina,6,PEZZELLA German,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M64,Argentina,8,ACUNA Marcos,10,7,70,0,0,1,0,1,2,4,0,2,0,6,4,9,1,0
+M64,Argentina,21,DYBALA Paulo,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M64,Argentina,22,MARTINEZ Lautaro,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+M64,France,1,LLORIS Hugo,24,11,45,0,0,1,0,11,10,0,2,0,0,1,23,24,0,0
+M64,France,4,VARANE Raphael,9,7,77,0,0,0,0,6,1,0,2,0,3,4,2,9,0,0
+M64,France,5,KOUNDE Jules,21,16,76,2,1,0,0,9,6,0,2,1,8,5,8,20,0,1
+M64,France,7,GRIEZMANN Antoine,7,5,71,0,0,0,0,1,2,1,3,0,2,4,1,6,1,0
+M64,France,8,TCHOUAMENI Aurelien,14,10,71,0,0,0,0,5,2,1,5,1,6,6,2,14,0,0
+M64,France,9,GIROUD Olivier,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M64,France,10,MBAPPE Kylian,8,5,62,0,0,0,0,0,4,1,3,0,1,3,4,4,2,2
+M64,France,11,DEMBELE Ousmane,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M64,France,14,RABIOT Adrien,12,7,58,0,0,1,0,5,3,1,2,0,5,5,2,11,1,0
+M64,France,18,UPAMECANO Dayot,19,11,57,0,0,0,0,10,5,0,4,0,1,10,8,19,0,0
+M64,France,22,HERNANDEZ Theo,8,7,87,0,0,0,0,4,3,0,1,0,1,3,4,8,0,0
+M64,France,3,DISASI Axel,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M64,France,12,KOLO MUANI Randal,2,0,0,0,1,0,0,0,1,0,0,0,1,0,1,2,0,0
+M64,France,13,FOFANA Youssouf,3,1,33,0,1,0,0,0,1,1,0,0,1,1,1,3,0,0
+M64,France,20,COMAN Kingsley,2,1,50,0,0,0,0,0,0,0,1,1,0,2,0,0,0,2
+M64,France,24,KONATE Ibrahima,1,1,100,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0
+M64,France,25,CAMAVINGA Eduardo,7,7,100,0,0,0,0,4,2,0,1,0,4,3,0,7,0,0
+M64,France,26,THURAM Marcus,9,5,55,0,0,0,0,0,2,3,2,2,4,2,3,7,0,2

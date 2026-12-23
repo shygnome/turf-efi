@@ -1,0 +1,32 @@
+Match,Team,#,Player,Line Breaks Attempted,Line Breaks Completed,Line Break Completion %,4 Units Attacking Line,4 Units Attacking Midfield Line,4 Units Midfield Line,4 Units Defensive Line,3 Units Attacking Line,3 Units Midfield Line,3 Units Defensive Line,2 Units Midfield Line,2 Units Defensive Line,Direction Through,Direction Around,Direction Over,Distribution Type Pass,Distribution Type Cross,Distribution Type Ball Progression
+M63,Croatia,1,LIVAKOVIC Dominik,12,10,83,0,0,1,0,3,3,0,5,0,0,0,12,12,0,0
+M63,Croatia,2,STANISIC Josip,13,8,61,1,0,0,0,4,3,3,2,0,1,8,4,11,1,1
+M63,Croatia,4,PERISIC Ivan,7,5,71,0,0,0,0,0,3,1,2,1,2,0,5,6,1,0
+M63,Croatia,7,MAJER Lovro,7,5,71,0,0,1,1,0,1,0,2,2,1,4,2,5,0,2
+M63,Croatia,8,KOVACIC Mateo,18,15,83,0,0,0,0,1,8,3,6,0,10,3,5,17,0,1
+M63,Croatia,9,KRAMARIC Andrej,1,1,100,0,0,0,0,0,1,0,0,0,1,0,0,1,0,0
+M63,Croatia,10,MODRIC Luka,22,18,81,1,0,0,0,5,4,1,11,0,8,6,8,21,0,1
+M63,Croatia,14,LIVAJA Marko,6,3,50,0,0,0,0,0,2,4,0,0,2,4,0,4,1,1
+M63,Croatia,18,ORSIC Mislav,7,3,42,0,0,1,1,0,1,2,2,0,3,3,1,7,0,0
+M63,Croatia,20,GVARDIOL Josko,11,9,81,0,0,0,0,2,3,0,5,1,1,6,4,11,0,0
+M63,Croatia,24,SUTALO Josip,11,9,81,0,0,0,0,6,1,1,3,0,5,4,2,10,0,1
+M63,Croatia,13,VLASIC Nikola,3,1,33,0,0,0,0,0,1,2,0,0,0,1,2,3,0,0
+M63,Croatia,15,PASALIC Mario,1,1,100,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0
+M63,Croatia,16,PETKOVIC Bruno,3,1,33,0,0,0,0,0,3,0,0,0,1,2,0,3,0,0
+M63,Croatia,26,JAKIC Kristijan,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M63,Morocco,1,BOUNOU Yassine,8,5,62,0,2,0,0,2,4,0,0,0,2,1,5,8,0,0
+M63,Morocco,2,HAKIMI Achraf,17,11,64,0,0,0,0,8,3,0,5,1,5,6,6,16,1,0
+M63,Morocco,4,AMRABAT Sofyan,11,9,81,0,0,0,0,6,1,0,3,1,4,5,2,11,0,0
+M63,Morocco,7,ZIYECH Hakim,25,14,56,0,0,0,0,5,8,2,9,1,10,5,10,23,2,0
+M63,Morocco,11,SABIRI Abdelhamid,2,1,50,0,0,0,0,1,1,0,0,0,0,1,1,1,0,1
+M63,Morocco,17,BOUFAL Sofiane,4,3,75,0,0,0,0,1,0,0,2,1,1,2,1,2,0,2
+M63,Morocco,18,EL YAMIQ Jawad,8,6,75,0,0,0,0,4,1,1,2,0,2,3,3,8,0,0
+M63,Morocco,19,EN-NESYRI Youssef,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+M63,Morocco,20,DARI Achraf,10,8,80,1,0,0,0,7,2,0,0,0,2,5,3,10,0,0
+M63,Morocco,23,EL KHANNOUSS Bilal,5,4,80,0,0,0,0,1,2,1,0,1,2,2,1,5,0,0
+M63,Morocco,25,ATTIAT-ALLAH Yahya,16,12,75,0,0,0,0,6,5,1,4,0,1,10,5,15,0,1
+M63,Morocco,8,OUNAHI Azzedine,9,8,88,0,0,0,0,0,0,0,9,0,4,5,0,9,0,0
+M63,Morocco,10,ZAROURY Anass,3,3,100,0,0,0,0,0,0,1,0,2,0,2,1,0,1,2
+M63,Morocco,13,CHAIR Ilias,2,1,50,0,0,0,0,0,0,1,1,0,0,0,2,1,1,0
+M63,Morocco,15,AMALLAH Selim,4,0,0,0,0,0,0,1,0,0,3,0,2,1,1,3,1,0
+M63,Morocco,24,BENOUN Badr,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
